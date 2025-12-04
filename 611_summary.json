@@ -1,0 +1,376 @@
+{
+  "total_items": 220,
+  "top_level_folders": 5,
+  "top_level_files": 1,
+  "folders_detail": [
+    {
+      "name": "Inbound-Tasks",
+      "path": "/Inbound-Tasks",
+      "file_count": 0,
+      "subfolder_count": 0,
+      "subfolders": [],
+      "file_types": {}
+    },
+    {
+      "name": "Manager-Tools",
+      "path": "/Manager-Tools",
+      "file_count": 1,
+      "subfolder_count": 2,
+      "subfolders": [
+        {
+          "name": "611_Invoice_Billing",
+          "path": "/Manager-Tools/611_Invoice_Billing",
+          "file_count": 7,
+          "subfolder_count": 1,
+          "subfolders": [
+            {
+              "name": "611_Review_Sheets",
+              "path": "/Manager-Tools/611_Invoice_Billing/611_Review_Sheets",
+              "file_count": 0,
+              "subfolder_count": 3,
+              "subfolders": [
+                {
+                  "name": "Finished_Review_Sheets",
+                  "path": "/Manager-Tools/611_Invoice_Billing/611_Review_Sheets/Finished_Review_Sheets",
+                  "file_count": 14,
+                  "subfolder_count": 0,
+                  "subfolders": [],
+                  "file_types": {
+                    "Google Sheet": 14
+                  }
+                },
+                {
+                  "name": "Review_Sheets_Ready",
+                  "path": "/Manager-Tools/611_Invoice_Billing/611_Review_Sheets/Review_Sheets_Ready",
+                  "file_count": 2,
+                  "subfolder_count": 0,
+                  "subfolders": [],
+                  "file_types": {
+                    "Google Sheet": 2
+                  }
+                },
+                {
+                  "name": "Live_Clean_Up_Sheets",
+                  "path": "/Manager-Tools/611_Invoice_Billing/611_Review_Sheets/Live_Clean_Up_Sheets",
+                  "file_count": 0,
+                  "subfolder_count": 0,
+                  "subfolders": [],
+                  "file_types": {}
+                }
+              ],
+              "file_types": {}
+            }
+          ],
+          "file_types": {
+            "Google Sheet": 5,
+            "PDF": 2
+          }
+        },
+        {
+          "name": "Templates",
+          "path": "/Manager-Tools/Templates",
+          "file_count": 0,
+          "subfolder_count": 3,
+          "subfolders": [
+            {
+              "name": "611-Work-Sheet-Templates",
+              "path": "/Manager-Tools/Templates/611-Work-Sheet-Templates",
+              "file_count": 2,
+              "subfolder_count": 0,
+              "subfolders": [],
+              "file_types": {
+                "Google Sheet": 2
+              }
+            },
+            {
+              "name": "Template-Tools",
+              "path": "/Manager-Tools/Templates/Template-Tools",
+              "file_count": 2,
+              "subfolder_count": 0,
+              "subfolders": [],
+              "file_types": {
+                "Google Sheet": 2
+              }
+            },
+            {
+              "name": "Backups",
+              "path": "/Manager-Tools/Templates/Backups",
+              "file_count": 5,
+              "subfolder_count": 0,
+              "subfolders": [],
+              "file_types": {
+                "Google Sheet": 5
+              }
+            }
+          ],
+          "file_types": {}
+        }
+      ],
+      "file_types": {
+        "Google Sheet": 1
+      }
+    },
+    {
+      "name": "611-Fly-Team",
+      "path": "/611-Fly-Team",
+      "file_count": 0,
+      "subfolder_count": 2,
+      "subfolders": [
+        {
+          "name": "Documentation",
+          "path": "/611-Fly-Team/Documentation",
+          "file_count": 3,
+          "subfolder_count": 0,
+          "subfolders": [],
+          "file_types": {
+            "Google Sheet": 1,
+            "Google Doc": 1,
+            "Google Slides": 1
+          }
+        },
+        {
+          "name": "611_Work_Sheets",
+          "path": "/611-Fly-Team/611_Work_Sheets",
+          "file_count": 0,
+          "subfolder_count": 2,
+          "subfolders": [
+            {
+              "name": "Live_Sheets",
+              "path": "/611-Fly-Team/611_Work_Sheets/Live_Sheets",
+              "file_count": 0,
+              "subfolder_count": 0,
+              "subfolders": [],
+              "file_types": {}
+            },
+            {
+              "name": "Completely_Finished_Sheets*",
+              "path": "/611-Fly-Team/611_Work_Sheets/Completely_Finished_Sheets*",
+              "file_count": 33,
+              "subfolder_count": 1,
+              "subfolders": [
+                {
+                  "name": "Original_Sheets",
+                  "path": "/611-Fly-Team/611_Work_Sheets/Completely_Finished_Sheets*/Original_Sheets",
+                  "file_count": 1,
+                  "subfolder_count": 0,
+                  "subfolders": [],
+                  "file_types": {
+                    "Google Sheet": 1
+                  }
+                }
+              ],
+              "file_types": {
+                "Google Sheet": 33
+              }
+            }
+          ],
+          "file_types": {}
+        }
+      ],
+      "file_types": {}
+    },
+    {
+      "name": "Sandbox",
+      "path": "/Sandbox",
+      "file_count": 11,
+      "subfolder_count": 4,
+      "subfolders": [
+        {
+          "name": "Duplicated-Files",
+          "path": "/Sandbox/Duplicated-Files",
+          "file_count": 11,
+          "subfolder_count": 0,
+          "subfolders": [],
+          "file_types": {
+            "Google Sheet": 9,
+            "VND.GOOGLE-APPS.FORM": 1,
+            "Google Doc": 1
+          }
+        },
+        {
+          "name": "Exports",
+          "path": "/Sandbox/Exports",
+          "file_count": 29,
+          "subfolder_count": 1,
+          "subfolders": [
+            {
+              "name": "Search Results",
+              "path": "/Sandbox/Exports/Search Results",
+              "file_count": 6,
+              "subfolder_count": 0,
+              "subfolders": [],
+              "file_types": {
+                "Google Sheet": 6
+              }
+            }
+          ],
+          "file_types": {
+            "CSV": 14,
+            "Google Sheet": 11,
+            "VND.GOOGLE-APPS.SCRIPT": 4
+          }
+        },
+        {
+          "name": "Helper Sheets",
+          "path": "/Sandbox/Helper Sheets",
+          "file_count": 2,
+          "subfolder_count": 0,
+          "subfolders": [],
+          "file_types": {
+            "Google Sheet": 2
+          }
+        },
+        {
+          "name": "Ben's Copied list of Sheets",
+          "path": "/Sandbox/Ben's Copied list of Sheets",
+          "file_count": 6,
+          "subfolder_count": 0,
+          "subfolders": [],
+          "file_types": {
+            "Google Sheet": 6
+          }
+        }
+      ],
+      "file_types": {
+        "Google Sheet": 11
+      }
+    },
+    {
+      "name": "Assigned",
+      "path": "/Assigned",
+      "file_count": 0,
+      "subfolder_count": 7,
+      "subfolders": [
+        {
+          "name": "Marissia",
+          "path": "/Assigned/Marissia",
+          "file_count": 1,
+          "subfolder_count": 0,
+          "subfolders": [],
+          "file_types": {
+            "Google Sheet": 1
+          }
+        },
+        {
+          "name": "Arie",
+          "path": "/Assigned/Arie",
+          "file_count": 4,
+          "subfolder_count": 0,
+          "subfolders": [],
+          "file_types": {
+            "Google Sheet": 4
+          }
+        },
+        {
+          "name": "Jasper",
+          "path": "/Assigned/Jasper",
+          "file_count": 0,
+          "subfolder_count": 1,
+          "subfolders": [
+            {
+              "name": "Sent to Jasper For Batch Unsubmit",
+              "path": "/Assigned/Jasper/Sent to Jasper For Batch Unsubmit",
+              "file_count": 1,
+              "subfolder_count": 0,
+              "subfolders": [],
+              "file_types": {
+                "Google Sheet": 1
+              }
+            }
+          ],
+          "file_types": {}
+        },
+        {
+          "name": "Tommy",
+          "path": "/Assigned/Tommy",
+          "file_count": 3,
+          "subfolder_count": 0,
+          "subfolders": [],
+          "file_types": {
+            "PLAIN": 1,
+            "HTML": 1,
+            "MARKDOWN": 1
+          }
+        },
+        {
+          "name": "Szi-chieh",
+          "path": "/Assigned/Szi-chieh",
+          "file_count": 0,
+          "subfolder_count": 1,
+          "subfolders": [
+            {
+              "name": "Before_Ben_Sheets",
+              "path": "/Assigned/Szi-chieh/Before_Ben_Sheets",
+              "file_count": 0,
+              "subfolder_count": 2,
+              "subfolders": [
+                {
+                  "name": "Stats_Added",
+                  "path": "/Assigned/Szi-chieh/Before_Ben_Sheets/Stats_Added",
+                  "file_count": 17,
+                  "subfolder_count": 0,
+                  "subfolders": [],
+                  "file_types": {
+                    "Google Sheet": 17
+                  }
+                },
+                {
+                  "name": "Combined_Versions",
+                  "path": "/Assigned/Szi-chieh/Before_Ben_Sheets/Combined_Versions",
+                  "file_count": 5,
+                  "subfolder_count": 0,
+                  "subfolders": [],
+                  "file_types": {
+                    "Google Sheet": 5
+                  }
+                }
+              ],
+              "file_types": {}
+            }
+          ],
+          "file_types": {}
+        },
+        {
+          "name": "Chris",
+          "path": "/Assigned/Chris",
+          "file_count": 3,
+          "subfolder_count": 1,
+          "subfolders": [
+            {
+              "name": "Proofread_Princeton_Cit_Sci_250527",
+              "path": "/Assigned/Chris/Proofread_Princeton_Cit_Sci_250527",
+              "file_count": 13,
+              "subfolder_count": 0,
+              "subfolders": [],
+              "file_types": {
+                "Google Sheet": 13
+              }
+            }
+          ],
+          "file_types": {
+            "Google Sheet": 2,
+            "PNG": 1
+          }
+        },
+        {
+          "name": "Ran",
+          "path": "/Assigned/Ran",
+          "file_count": 1,
+          "subfolder_count": 0,
+          "subfolders": [],
+          "file_types": {
+            "Google Sheet": 1
+          }
+        }
+      ],
+      "file_types": {}
+    }
+  ],
+  "top_files": [
+    {
+      "name": "Read Me",
+      "type": "Google Doc",
+      "path": "/Read Me"
+    }
+  ]
+}

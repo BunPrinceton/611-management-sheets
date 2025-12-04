@@ -1,0 +1,2658 @@
+{
+  "folder": {
+    "id": "1KwjMuHtPMFX8F580XwMRxETx2ZsnuIVx",
+    "name": "611 Management Sheets",
+    "webViewLink": "https://drive.google.com/drive/folders/1KwjMuHtPMFX8F580XwMRxETx2ZsnuIVx",
+    "modifiedTime": "2025-04-07T23:06:34.556Z"
+  },
+  "structure": {
+    "folders": [
+      {
+        "name": "Inbound-Tasks",
+        "id": "1ubfrDT8_xDS8L4lZnCX2NRB2pkldPy0Y",
+        "modified": "2025-12-04T00:59:09.997Z",
+        "size": "N/A",
+        "webViewLink": "https://drive.google.com/drive/folders/1ubfrDT8_xDS8L4lZnCX2NRB2pkldPy0Y",
+        "description": "",
+        "path": "/Inbound-Tasks",
+        "type": "folder",
+        "contents": {
+          "folders": [],
+          "files": [],
+          "total_items": 0
+        }
+      },
+      {
+        "name": "Manager-Tools",
+        "id": "1Up59914P9sjLfsdg8LRvDTQYXpVGRcR8",
+        "modified": "2025-12-04T00:58:57.375Z",
+        "size": "N/A",
+        "webViewLink": "https://drive.google.com/drive/folders/1Up59914P9sjLfsdg8LRvDTQYXpVGRcR8",
+        "description": "",
+        "path": "/Manager-Tools",
+        "type": "folder",
+        "contents": {
+          "folders": [
+            {
+              "name": "611_Invoice_Billing",
+              "id": "14D6tvbwL-WaY6PhRYRBy-mci63bzhKqw",
+              "modified": "2025-04-07T22:49:14.687Z",
+              "size": "N/A",
+              "webViewLink": "https://drive.google.com/drive/folders/14D6tvbwL-WaY6PhRYRBy-mci63bzhKqw",
+              "description": "",
+              "path": "/Manager-Tools/611_Invoice_Billing",
+              "type": "folder",
+              "contents": {
+                "folders": [
+                  {
+                    "name": "611_Review_Sheets",
+                    "id": "1nqTf_-mPkSq4m5mzM9JDnmP3rzzk-EXI",
+                    "modified": "2025-03-17T16:00:31.423Z",
+                    "size": "N/A",
+                    "webViewLink": "https://drive.google.com/drive/folders/1nqTf_-mPkSq4m5mzM9JDnmP3rzzk-EXI",
+                    "description": "",
+                    "path": "/Manager-Tools/611_Invoice_Billing/611_Review_Sheets",
+                    "type": "folder",
+                    "contents": {
+                      "folders": [
+                        {
+                          "name": "Finished_Review_Sheets",
+                          "id": "1Xc6r5kAbWqlJs90X61UXI7ydHTrG3bVh",
+                          "modified": "2025-03-17T15:56:51.979Z",
+                          "size": "N/A",
+                          "webViewLink": "https://drive.google.com/drive/folders/1Xc6r5kAbWqlJs90X61UXI7ydHTrG3bVh",
+                          "description": "",
+                          "path": "/Manager-Tools/611_Invoice_Billing/611_Review_Sheets/Finished_Review_Sheets",
+                          "type": "folder",
+                          "contents": {
+                            "folders": [],
+                            "files": [
+                              {
+                                "name": "unproofread_somas_sorted_by_size_CB_and_VNC_review",
+                                "id": "1Mr7CWRIp29gANAxqjwtpqfqZrtdEAXNGtt9fp008Du0",
+                                "modified": "2025-12-02T05:42:38.831Z",
+                                "size": "12897",
+                                "webViewLink": "https://docs.google.com/spreadsheets/d/1Mr7CWRIp29gANAxqjwtpqfqZrtdEAXNGtt9fp008Du0/edit?usp=drivesdk",
+                                "description": "",
+                                "path": "/Manager-Tools/611_Invoice_Billing/611_Review_Sheets/Finished_Review_Sheets/unproofread_somas_sorted_by_size_CB_and_VNC_review",
+                                "type": "file",
+                                "file_type": "Google Sheet"
+                              },
+                              {
+                                "name": "vnc_low_nblast_root_ID_need_Unsubmit_Review",
+                                "id": "1R_hKDyBtbySQg1AGVCkianb_WtZkOnOK-taHTFZyUp4",
+                                "modified": "2025-05-19T20:16:20.011Z",
+                                "size": "6841",
+                                "webViewLink": "https://docs.google.com/spreadsheets/d/1R_hKDyBtbySQg1AGVCkianb_WtZkOnOK-taHTFZyUp4/edit?usp=drivesdk",
+                                "description": "",
+                                "path": "/Manager-Tools/611_Invoice_Billing/611_Review_Sheets/Finished_Review_Sheets/vnc_low_nblast_root_ID_need_Unsubmit_Review",
+                                "type": "file",
+                                "file_type": "Google Sheet"
+                              },
+                              {
+                                "name": "100-200_synapses_CB-VNC_review",
+                                "id": "1l6TYvc5QM1VEthVuaYw4Q2FqkobNUBGF2oD-XuOgWsM",
+                                "modified": "2025-03-17T14:22:53.571Z",
+                                "size": "10937",
+                                "webViewLink": "https://docs.google.com/spreadsheets/d/1l6TYvc5QM1VEthVuaYw4Q2FqkobNUBGF2oD-XuOgWsM/edit?usp=drivesdk",
+                                "description": "",
+                                "path": "/Manager-Tools/611_Invoice_Billing/611_Review_Sheets/Finished_Review_Sheets/100-200_synapses_CB-VNC_review",
+                                "type": "file",
+                                "file_type": "Google Sheet"
+                              },
+                              {
+                                "name": "54K_238+_Syn_Obj_2_review",
+                                "id": "1jbnABTzS5xWoeXEHx5w4JTtMrqKIx8L8XtxpOXhDbKc",
+                                "modified": "2025-02-22T01:00:13.053Z",
+                                "size": "10954",
+                                "webViewLink": "https://docs.google.com/spreadsheets/d/1jbnABTzS5xWoeXEHx5w4JTtMrqKIx8L8XtxpOXhDbKc/edit?usp=drivesdk",
+                                "description": "",
+                                "path": "/Manager-Tools/611_Invoice_Billing/611_Review_Sheets/Finished_Review_Sheets/54K_238+_Syn_Obj_2_review",
+                                "type": "file",
+                                "file_type": "Google Sheet"
+                              },
+                              {
+                                "name": "54K_200+_Syn_Obj_1_Review",
+                                "id": "1_3zI-qT-we5C7bOXhuzGunz4EifhFN6DfMiJWTZjw_g",
+                                "modified": "2025-02-18T06:15:22.036Z",
+                                "size": "10620",
+                                "webViewLink": "https://docs.google.com/spreadsheets/d/1_3zI-qT-we5C7bOXhuzGunz4EifhFN6DfMiJWTZjw_g/edit?usp=drivesdk",
+                                "description": "",
+                                "path": "/Manager-Tools/611_Invoice_Billing/611_Review_Sheets/Finished_Review_Sheets/54K_200+_Syn_Obj_1_Review",
+                                "type": "file",
+                                "file_type": "Google Sheet"
+                              },
+                              {
+                                "name": "Sheet_2_v274_unproofread_OL-RightBox10_group2_review_1_2",
+                                "id": "1u6d-4TXOZDBc--eqxXsmTcqQACa-xX7gP_xYHsgk574",
+                                "modified": "2025-02-13T00:42:33.501Z",
+                                "size": "4787",
+                                "webViewLink": "https://docs.google.com/spreadsheets/d/1u6d-4TXOZDBc--eqxXsmTcqQACa-xX7gP_xYHsgk574/edit?usp=drivesdk",
+                                "description": "",
+                                "path": "/Manager-Tools/611_Invoice_Billing/611_Review_Sheets/Finished_Review_Sheets/Sheet_2_v274_unproofread_OL-RightBox10_group2_review_1_2",
+                                "type": "file",
+                                "file_type": "Google Sheet"
+                              },
+                              {
+                                "name": "unproofread_segments_with_200+_synapses_in_central_brain_materialization_v365_Review",
+                                "id": "1bF001j4c55sNacoRqudwrQwnT_qHupqyn6NrKI08E50",
+                                "modified": "2025-02-13T00:07:33.766Z",
+                                "size": "20501",
+                                "webViewLink": "https://docs.google.com/spreadsheets/d/1bF001j4c55sNacoRqudwrQwnT_qHupqyn6NrKI08E50/edit?usp=drivesdk",
+                                "description": "",
+                                "path": "/Manager-Tools/611_Invoice_Billing/611_Review_Sheets/Finished_Review_Sheets/unproofread_segments_with_200+_synapses_in_central_brain_materialization_v365_Review",
+                                "type": "file",
+                                "file_type": "Google Sheet"
+                              },
+                              {
+                                "name": "central_brain_nblast_scores_sorted_Review",
+                                "id": "134JC4Olt0Q2Tini5L9F3dAQcuEFrzndhygDFZE9wDzo",
+                                "modified": "2025-02-12T20:00:02.818Z",
+                                "size": "20847",
+                                "webViewLink": "https://docs.google.com/spreadsheets/d/134JC4Olt0Q2Tini5L9F3dAQcuEFrzndhygDFZE9wDzo/edit?usp=drivesdk",
+                                "description": "",
+                                "path": "/Manager-Tools/611_Invoice_Billing/611_Review_Sheets/Finished_Review_Sheets/central_brain_nblast_scores_sorted_Review",
+                                "type": "file",
+                                "file_type": "Google Sheet"
+                              },
+                              {
+                                "name": "proofread_tooSmall_Review",
+                                "id": "13nMEaDgB4lIlMCPQnI8akTWVBq_T0ifgTz_fbL9QzCM",
+                                "modified": "2025-02-12T19:58:15.023Z",
+                                "size": "13121",
+                                "webViewLink": "https://docs.google.com/spreadsheets/d/13nMEaDgB4lIlMCPQnI8akTWVBq_T0ifgTz_fbL9QzCM/edit?usp=drivesdk",
+                                "description": "",
+                                "path": "/Manager-Tools/611_Invoice_Billing/611_Review_Sheets/Finished_Review_Sheets/proofread_tooSmall_Review",
+                                "type": "file",
+                                "file_type": "Google Sheet"
+                              },
+                              {
+                                "name": "unproofread_segments_with_200+_synapses_in_vnc_materialization_v365_Review",
+                                "id": "1JywxDKAbAHswH44T8HI4RqDT2HZoOT0GL_6shnA-t3M",
+                                "modified": "2025-02-12T19:56:32.974Z",
+                                "size": "5263",
+                                "webViewLink": "https://docs.google.com/spreadsheets/d/1JywxDKAbAHswH44T8HI4RqDT2HZoOT0GL_6shnA-t3M/edit?usp=drivesdk",
+                                "description": "",
+                                "path": "/Manager-Tools/611_Invoice_Billing/611_Review_Sheets/Finished_Review_Sheets/unproofread_segments_with_200+_synapses_in_vnc_materialization_v365_Review",
+                                "type": "file",
+                                "file_type": "Google Sheet"
+                              },
+                              {
+                                "name": "2024-10-29_banc_tracing_issues_review",
+                                "id": "16B8-UFOkeTV6UVt4R1CQJEZ314o5U7Du1-VaEubp2Jw",
+                                "modified": "2025-02-12T19:52:06.377Z",
+                                "size": "6192",
+                                "webViewLink": "https://docs.google.com/spreadsheets/d/16B8-UFOkeTV6UVt4R1CQJEZ314o5U7Du1-VaEubp2Jw/edit?usp=drivesdk",
+                                "description": "",
+                                "path": "/Manager-Tools/611_Invoice_Billing/611_Review_Sheets/Finished_Review_Sheets/2024-10-29_banc_tracing_issues_review",
+                                "type": "file",
+                                "file_type": "Google Sheet"
+                              },
+                              {
+                                "name": "sensory_needs_tracing_Nov_25_Review",
+                                "id": "1GocbtmQstAcSeEhXcoSDTJ0RoxH2-7Gz_oytkrrEI6w",
+                                "modified": "2025-02-12T19:48:33.397Z",
+                                "size": "5741",
+                                "webViewLink": "https://docs.google.com/spreadsheets/d/1GocbtmQstAcSeEhXcoSDTJ0RoxH2-7Gz_oytkrrEI6w/edit?usp=drivesdk",
+                                "description": "",
+                                "path": "/Manager-Tools/611_Invoice_Billing/611_Review_Sheets/Finished_Review_Sheets/sensory_needs_tracing_Nov_25_Review",
+                                "type": "file",
+                                "file_type": "Google Sheet"
+                              },
+                              {
+                                "name": "v274_unproofread_OL-RightBox10_group2_review_1_1",
+                                "id": "1MRbh467HhnpTLT-LkX2Zy1uAGTWNEfiFUCmF1uGqQxk",
+                                "modified": "2025-02-03T15:56:34.603Z",
+                                "size": "10224",
+                                "webViewLink": "https://docs.google.com/spreadsheets/d/1MRbh467HhnpTLT-LkX2Zy1uAGTWNEfiFUCmF1uGqQxk/edit?usp=drivesdk",
+                                "description": "",
+                                "path": "/Manager-Tools/611_Invoice_Billing/611_Review_Sheets/Finished_Review_Sheets/v274_unproofread_OL-RightBox10_group2_review_1_1",
+                                "type": "file",
+                                "file_type": "Google Sheet"
+                              },
+                              {
+                                "name": "v254_unproofread_OL-Right_group2_Review",
+                                "id": "1Y6dCHXTHv8_lf4tUrGDgIt0CmOY9L-C0QsZ8smxQhJA",
+                                "modified": "2025-01-10T01:04:34.711Z",
+                                "size": "20081",
+                                "webViewLink": "https://docs.google.com/spreadsheets/d/1Y6dCHXTHv8_lf4tUrGDgIt0CmOY9L-C0QsZ8smxQhJA/edit?usp=drivesdk",
+                                "description": "",
+                                "path": "/Manager-Tools/611_Invoice_Billing/611_Review_Sheets/Finished_Review_Sheets/v254_unproofread_OL-Right_group2_Review",
+                                "type": "file",
+                                "file_type": "Google Sheet"
+                              }
+                            ],
+                            "total_items": 14
+                          }
+                        },
+                        {
+                          "name": "Review_Sheets_Ready",
+                          "id": "1eFu8Rtd2D0_1siTjjGTa3T_hpdr7K_Zx",
+                          "modified": "2025-02-17T14:51:29.006Z",
+                          "size": "N/A",
+                          "webViewLink": "https://drive.google.com/drive/folders/1eFu8Rtd2D0_1siTjjGTa3T_hpdr7K_Zx",
+                          "description": "",
+                          "path": "/Manager-Tools/611_Invoice_Billing/611_Review_Sheets/Review_Sheets_Ready",
+                          "type": "folder",
+                          "contents": {
+                            "folders": [],
+                            "files": [
+                              {
+                                "name": "BANCv484_unproofread_pre_root_ids_with_100-200_PREsynapses_VNC_review",
+                                "id": "1xkqKykcplXvvNTgdeuvmkX40EB48TWU_7rnZEw1ujfM",
+                                "modified": "2025-03-17T14:42:05.328Z",
+                                "size": "5897",
+                                "webViewLink": "https://docs.google.com/spreadsheets/d/1xkqKykcplXvvNTgdeuvmkX40EB48TWU_7rnZEw1ujfM/edit?usp=drivesdk",
+                                "description": "",
+                                "path": "/Manager-Tools/611_Invoice_Billing/611_Review_Sheets/Review_Sheets_Ready/BANCv484_unproofread_pre_root_ids_with_100-200_PREsynapses_VNC_review",
+                                "type": "file",
+                                "file_type": "Google Sheet"
+                              },
+                              {
+                                "name": "BANCv495_1-5000_unproofread_pre_root_ids_with_100-200_PREsynapses_CentralBrain_review",
+                                "id": "1uGEcCFQ646Urfbecasg5IrxGkwPG00Sizz2ZCzxXqm4",
+                                "modified": "2025-03-17T14:35:34.430Z",
+                                "size": "6528",
+                                "webViewLink": "https://docs.google.com/spreadsheets/d/1uGEcCFQ646Urfbecasg5IrxGkwPG00Sizz2ZCzxXqm4/edit?usp=drivesdk",
+                                "description": "",
+                                "path": "/Manager-Tools/611_Invoice_Billing/611_Review_Sheets/Review_Sheets_Ready/BANCv495_1-5000_unproofread_pre_root_ids_with_100-200_PREsynapses_CentralBrain_review",
+                                "type": "file",
+                                "file_type": "Google Sheet"
+                              }
+                            ],
+                            "total_items": 2
+                          }
+                        },
+                        {
+                          "name": "Live_Clean_Up_Sheets",
+                          "id": "1Zck8N7a_CpxwRPaeL04gkVhsgxDBFNIs",
+                          "modified": "2025-01-14T19:07:11.880Z",
+                          "size": "N/A",
+                          "webViewLink": "https://drive.google.com/drive/folders/1Zck8N7a_CpxwRPaeL04gkVhsgxDBFNIs",
+                          "description": "",
+                          "path": "/Manager-Tools/611_Invoice_Billing/611_Review_Sheets/Live_Clean_Up_Sheets",
+                          "type": "folder",
+                          "contents": {
+                            "folders": [],
+                            "files": [],
+                            "total_items": 0
+                          }
+                        }
+                      ],
+                      "files": [],
+                      "total_items": 19
+                    }
+                  }
+                ],
+                "files": [
+                  {
+                    "name": "BILLINGApril2025TeamCBanc[67].xlsx",
+                    "id": "1OpXsMZBdRfqWoRRad3LeMsAJcbiq38-E",
+                    "modified": "2025-05-07T16:25:16.000Z",
+                    "size": "59280",
+                    "webViewLink": "https://docs.google.com/spreadsheets/d/1OpXsMZBdRfqWoRRad3LeMsAJcbiq38-E/edit?usp=drivesdk&ouid=115525320915187952986&rtpof=true&sd=true",
+                    "description": "",
+                    "path": "/Manager-Tools/611_Invoice_Billing/BILLINGApril2025TeamCBanc[67].xlsx",
+                    "type": "file",
+                    "file_type": "Google Sheet"
+                  },
+                  {
+                    "name": "Invoice_March_2025.pdf",
+                    "id": "1_VFoguzf4mAGTFD3szk53lcaVcckqx4T",
+                    "modified": "2025-05-07T16:22:45.038Z",
+                    "size": "50587",
+                    "webViewLink": "https://drive.google.com/file/d/1_VFoguzf4mAGTFD3szk53lcaVcckqx4T/view?usp=drivesdk",
+                    "description": "",
+                    "path": "/Manager-Tools/611_Invoice_Billing/Invoice_March_2025.pdf",
+                    "type": "file",
+                    "file_type": "PDF"
+                  },
+                  {
+                    "name": "Invoice_April_2025.pdf",
+                    "id": "1VSj0ipQjswueTZpNM0rvBLSvZvSMKmyD",
+                    "modified": "2025-05-07T16:21:43.285Z",
+                    "size": "50573",
+                    "webViewLink": "https://drive.google.com/file/d/1VSj0ipQjswueTZpNM0rvBLSvZvSMKmyD/view?usp=drivesdk",
+                    "description": "",
+                    "path": "/Manager-Tools/611_Invoice_Billing/Invoice_April_2025.pdf",
+                    "type": "file",
+                    "file_type": "PDF"
+                  },
+                  {
+                    "name": "HARVARD_BILLING-March1-312025",
+                    "id": "1pG5GpubLT7wVIlF54GJy5DXWHzoctTndAmyXAHIo1fE",
+                    "modified": "2025-04-07T22:36:00.151Z",
+                    "size": "3472",
+                    "webViewLink": "https://docs.google.com/spreadsheets/d/1pG5GpubLT7wVIlF54GJy5DXWHzoctTndAmyXAHIo1fE/edit?usp=drivesdk",
+                    "description": "",
+                    "path": "/Manager-Tools/611_Invoice_Billing/HARVARD_BILLING-March1-312025",
+                    "type": "file",
+                    "file_type": "Google Sheet"
+                  },
+                  {
+                    "name": "Invoice 611 Checking Data",
+                    "id": "1-KM_1zm0XiS_849EvXBU3MIlzWrfMvC6m_ab_ZBM8PM",
+                    "modified": "2025-03-21T18:05:41.960Z",
+                    "size": "1024",
+                    "webViewLink": "https://docs.google.com/spreadsheets/d/1-KM_1zm0XiS_849EvXBU3MIlzWrfMvC6m_ab_ZBM8PM/edit?usp=drivesdk",
+                    "description": "",
+                    "path": "/Manager-Tools/611_Invoice_Billing/Invoice 611 Checking Data",
+                    "type": "file",
+                    "file_type": "Google Sheet"
+                  },
+                  {
+                    "name": "BILLING Harvard-February2025",
+                    "id": "1NqbgSC52k8yLEt_WuweeeRKMGOhiKqLEK_QlOvfClmg",
+                    "modified": "2025-03-21T17:50:23.651Z",
+                    "size": "2876",
+                    "webViewLink": "https://docs.google.com/spreadsheets/d/1NqbgSC52k8yLEt_WuweeeRKMGOhiKqLEK_QlOvfClmg/edit?usp=drivesdk",
+                    "description": "",
+                    "path": "/Manager-Tools/611_Invoice_Billing/BILLING Harvard-February2025",
+                    "type": "file",
+                    "file_type": "Google Sheet"
+                  },
+                  {
+                    "name": "BILLING Harvard-February2025.xlsx",
+                    "id": "1kiL0OfwnupdcQsnbr3-bfQlhqR6SB8ym",
+                    "modified": "2025-03-21T17:43:52.000Z",
+                    "size": "17108",
+                    "webViewLink": "https://docs.google.com/spreadsheets/d/1kiL0OfwnupdcQsnbr3-bfQlhqR6SB8ym/edit?usp=drivesdk&ouid=115525320915187952986&rtpof=true&sd=true",
+                    "description": "",
+                    "path": "/Manager-Tools/611_Invoice_Billing/BILLING Harvard-February2025.xlsx",
+                    "type": "file",
+                    "file_type": "Google Sheet"
+                  }
+                ],
+                "total_items": 27
+              }
+            },
+            {
+              "name": "Templates",
+              "id": "1_YzGZ5eYoM_aHbZoQK92OyWVqyb39cMC",
+              "modified": "2024-10-29T17:21:26.903Z",
+              "size": "N/A",
+              "webViewLink": "https://drive.google.com/drive/folders/1_YzGZ5eYoM_aHbZoQK92OyWVqyb39cMC",
+              "description": "",
+              "path": "/Manager-Tools/Templates",
+              "type": "folder",
+              "contents": {
+                "folders": [
+                  {
+                    "name": "611-Work-Sheet-Templates",
+                    "id": "1AZLkaINlzLlwLRTstoC8517TPfW7V5HS",
+                    "modified": "2025-12-04T00:50:54.554Z",
+                    "size": "N/A",
+                    "webViewLink": "https://drive.google.com/drive/folders/1AZLkaINlzLlwLRTstoC8517TPfW7V5HS",
+                    "description": "",
+                    "path": "/Manager-Tools/Templates/611-Work-Sheet-Templates",
+                    "type": "folder",
+                    "contents": {
+                      "folders": [],
+                      "files": [
+                        {
+                          "name": "Template_Of_Regular_Sheet",
+                          "id": "12qR0Mx0kEPYXAoNqpffDb93eALfNA2UdbmTtIDHML5E",
+                          "modified": "2025-11-08T02:49:29.967Z",
+                          "size": "3729",
+                          "webViewLink": "https://docs.google.com/spreadsheets/d/12qR0Mx0kEPYXAoNqpffDb93eALfNA2UdbmTtIDHML5E/edit?usp=drivesdk",
+                          "description": "",
+                          "path": "/Manager-Tools/Templates/611-Work-Sheet-Templates/Template_Of_Regular_Sheet",
+                          "type": "file",
+                          "file_type": "Google Sheet"
+                        },
+                        {
+                          "name": "Template_Review_Sheet",
+                          "id": "1OAjBgrDLn-ic89tmhUrbW-XQbe1uunduAJ1wEeiCUEQ",
+                          "modified": "2025-11-08T02:49:01.176Z",
+                          "size": "3920",
+                          "webViewLink": "https://docs.google.com/spreadsheets/d/1OAjBgrDLn-ic89tmhUrbW-XQbe1uunduAJ1wEeiCUEQ/edit?usp=drivesdk",
+                          "description": "",
+                          "path": "/Manager-Tools/Templates/611-Work-Sheet-Templates/Template_Review_Sheet",
+                          "type": "file",
+                          "file_type": "Google Sheet"
+                        }
+                      ],
+                      "total_items": 2
+                    }
+                  },
+                  {
+                    "name": "Template-Tools",
+                    "id": "1eXrpvOpfyCszBX4SQDBgNvWjWko2e4b2",
+                    "modified": "2025-12-04T00:50:41.108Z",
+                    "size": "N/A",
+                    "webViewLink": "https://drive.google.com/drive/folders/1eXrpvOpfyCszBX4SQDBgNvWjWko2e4b2",
+                    "description": "",
+                    "path": "/Manager-Tools/Templates/Template-Tools",
+                    "type": "folder",
+                    "contents": {
+                      "folders": [],
+                      "files": [
+                        {
+                          "name": "New Sheet Filter and Ranges A:1",
+                          "id": "1ZVQ_l_xqZ5o-R-fxwGU556Yf_WuLukv_VChUAfnGJzQ",
+                          "modified": "2025-10-24T14:29:57.778Z",
+                          "size": "11041",
+                          "webViewLink": "https://docs.google.com/spreadsheets/d/1ZVQ_l_xqZ5o-R-fxwGU556Yf_WuLukv_VChUAfnGJzQ/edit?usp=drivesdk",
+                          "description": "",
+                          "path": "/Manager-Tools/Templates/Template-Tools/New Sheet Filter and Ranges A:1",
+                          "type": "file",
+                          "file_type": "Google Sheet"
+                        },
+                        {
+                          "name": "adding_quotes_and_commas_to_comma_separated_values_or_csv",
+                          "id": "1ZtGVdWZqBoJdV4e_YCTgQzirLRMo3fFGrHh4jf0MzDM",
+                          "modified": "2025-06-25T22:46:24.901Z",
+                          "size": "6336",
+                          "webViewLink": "https://docs.google.com/spreadsheets/d/1ZtGVdWZqBoJdV4e_YCTgQzirLRMo3fFGrHh4jf0MzDM/edit?usp=drivesdk",
+                          "description": "",
+                          "path": "/Manager-Tools/Templates/Template-Tools/adding_quotes_and_commas_to_comma_separated_values_or_csv",
+                          "type": "file",
+                          "file_type": "Google Sheet"
+                        }
+                      ],
+                      "total_items": 2
+                    }
+                  },
+                  {
+                    "name": "Backups",
+                    "id": "1TubWjdjHmlzkhUZ5eyr5ktdnbsDmqxm4",
+                    "modified": "2025-01-14T18:20:19.064Z",
+                    "size": "N/A",
+                    "webViewLink": "https://drive.google.com/drive/folders/1TubWjdjHmlzkhUZ5eyr5ktdnbsDmqxm4",
+                    "description": "",
+                    "path": "/Manager-Tools/Templates/Backups",
+                    "type": "folder",
+                    "contents": {
+                      "folders": [],
+                      "files": [
+                        {
+                          "name": "Sheet Filter and Ranges A:1",
+                          "id": "1zDGwyweOTmwpQMs0T9yxFnGeKhgN0GiUMORtKVN_ouY",
+                          "modified": "2025-06-02T21:17:53.448Z",
+                          "size": "289771",
+                          "webViewLink": "https://docs.google.com/spreadsheets/d/1zDGwyweOTmwpQMs0T9yxFnGeKhgN0GiUMORtKVN_ouY/edit?usp=drivesdk",
+                          "description": "",
+                          "path": "/Manager-Tools/Templates/Backups/Sheet Filter and Ranges A:1",
+                          "type": "file",
+                          "file_type": "Google Sheet"
+                        },
+                        {
+                          "name": "Copy of Sheet Filter and Ranges A:1 - May 13, 12:47\u202fPM",
+                          "id": "18pjnmI2KdzFr11yPfZvYliAI_SJnSCxWtWZQlUDOJFY",
+                          "modified": "2025-05-14T16:23:30.524Z",
+                          "size": "422833",
+                          "webViewLink": "https://docs.google.com/spreadsheets/d/18pjnmI2KdzFr11yPfZvYliAI_SJnSCxWtWZQlUDOJFY/edit?usp=drivesdk",
+                          "description": "",
+                          "path": "/Manager-Tools/Templates/Backups/Copy of Sheet Filter and Ranges A:1 - May 13, 12:47\u202fPM",
+                          "type": "file",
+                          "file_type": "Google Sheet"
+                        },
+                        {
+                          "name": "Copy of Copy of Template_Clean_Up_Need_2nd",
+                          "id": "1WErDzQrlrwXcAT5ObzKOT1Nd2mByfnasfyVTfoHSZWo",
+                          "modified": "2025-01-14T18:20:26.172Z",
+                          "size": "2658",
+                          "webViewLink": "https://docs.google.com/spreadsheets/d/1WErDzQrlrwXcAT5ObzKOT1Nd2mByfnasfyVTfoHSZWo/edit?usp=drivesdk",
+                          "description": "",
+                          "path": "/Manager-Tools/Templates/Backups/Copy of Copy of Template_Clean_Up_Need_2nd",
+                          "type": "file",
+                          "file_type": "Google Sheet"
+                        },
+                        {
+                          "name": "Copy of Template_Clean_Up_Need_2nd",
+                          "id": "1pgr5zfkko8FEKr8NDo56n6f6msgJ5tecssitWX6d4lE",
+                          "modified": "2025-01-14T18:20:23.419Z",
+                          "size": "2658",
+                          "webViewLink": "https://docs.google.com/spreadsheets/d/1pgr5zfkko8FEKr8NDo56n6f6msgJ5tecssitWX6d4lE/edit?usp=drivesdk",
+                          "description": "",
+                          "path": "/Manager-Tools/Templates/Backups/Copy of Template_Clean_Up_Need_2nd",
+                          "type": "file",
+                          "file_type": "Google Sheet"
+                        },
+                        {
+                          "name": "Copy of Sheet Filter and Ranges A:1",
+                          "id": "1wpzz0QPzo0LozVdPzisXw3_tRcbtkBbkM_KZdVgK9s0",
+                          "modified": "2025-01-14T18:18:48.918Z",
+                          "size": "4266",
+                          "webViewLink": "https://docs.google.com/spreadsheets/d/1wpzz0QPzo0LozVdPzisXw3_tRcbtkBbkM_KZdVgK9s0/edit?usp=drivesdk",
+                          "description": "",
+                          "path": "/Manager-Tools/Templates/Backups/Copy of Sheet Filter and Ranges A:1",
+                          "type": "file",
+                          "file_type": "Google Sheet"
+                        }
+                      ],
+                      "total_items": 5
+                    }
+                  }
+                ],
+                "files": [],
+                "total_items": 12
+              }
+            }
+          ],
+          "files": [
+            {
+              "name": "Ben's Master Status Sheet",
+              "id": "1bBfeOEZAaWZyFr2syWjMD2oiGB9z0mqJke56azRQTRM",
+              "modified": "2025-11-28T01:30:45.407Z",
+              "size": "139379",
+              "webViewLink": "https://docs.google.com/spreadsheets/d/1bBfeOEZAaWZyFr2syWjMD2oiGB9z0mqJke56azRQTRM/edit?usp=drivesdk",
+              "description": "",
+              "path": "/Manager-Tools/Ben's Master Status Sheet",
+              "type": "file",
+              "file_type": "Google Sheet"
+            }
+          ],
+          "total_items": 42
+        }
+      },
+      {
+        "name": "611-Fly-Team",
+        "id": "1ohpAPVUhBbqn38HMW9MqzpWEzb5lc1DE",
+        "modified": "2025-12-04T00:56:40.026Z",
+        "size": "N/A",
+        "webViewLink": "https://drive.google.com/drive/folders/1ohpAPVUhBbqn38HMW9MqzpWEzb5lc1DE",
+        "description": "",
+        "path": "/611-Fly-Team",
+        "type": "folder",
+        "contents": {
+          "folders": [
+            {
+              "name": "Documentation",
+              "id": "1PS7lF8RdyhYZo0ldTLej-5UAJCk4kssL",
+              "modified": "2025-08-23T16:57:50.134Z",
+              "size": "N/A",
+              "webViewLink": "https://drive.google.com/drive/folders/1PS7lF8RdyhYZo0ldTLej-5UAJCk4kssL",
+              "description": "",
+              "path": "/611-Fly-Team/Documentation",
+              "type": "folder",
+              "contents": {
+                "folders": [],
+                "files": [
+                  {
+                    "name": "611 BANC Contributors",
+                    "id": "1IYqaXWA1yex62jsF3O-e08hh5N1P_4TNIYK5UnBmOtA",
+                    "modified": "2025-07-15T21:25:05.223Z",
+                    "size": "3724",
+                    "webViewLink": "https://docs.google.com/spreadsheets/d/1IYqaXWA1yex62jsF3O-e08hh5N1P_4TNIYK5UnBmOtA/edit?usp=drivesdk",
+                    "description": "",
+                    "path": "/611-Fly-Team/Documentation/611 BANC Contributors",
+                    "type": "file",
+                    "file_type": "Google Sheet"
+                  },
+                  {
+                    "name": "611 Training Outline",
+                    "id": "1AiSMzHoTxD-Lqv-upGTbUUkAo53Xl21sBnh-FAhD0ss",
+                    "modified": "2025-02-06T17:39:53.294Z",
+                    "size": "1024",
+                    "webViewLink": "https://docs.google.com/document/d/1AiSMzHoTxD-Lqv-upGTbUUkAo53Xl21sBnh-FAhD0ss/edit?usp=drivesdk",
+                    "description": "",
+                    "path": "/611-Fly-Team/Documentation/611 Training Outline",
+                    "type": "file",
+                    "file_type": "Google Doc"
+                  },
+                  {
+                    "name": "Proofreading Tags and Their Meaning",
+                    "id": "1u-OqV14ijmMjpdG4oqQnoIkCZtAXskrtON77BpOjowQ",
+                    "modified": "2024-12-19T18:53:43.874Z",
+                    "size": "8061",
+                    "webViewLink": "https://docs.google.com/presentation/d/1u-OqV14ijmMjpdG4oqQnoIkCZtAXskrtON77BpOjowQ/edit?usp=drivesdk",
+                    "description": "",
+                    "path": "/611-Fly-Team/Documentation/Proofreading Tags and Their Meaning",
+                    "type": "file",
+                    "file_type": "Google Slides"
+                  }
+                ],
+                "total_items": 3
+              }
+            },
+            {
+              "name": "611_Work_Sheets",
+              "id": "1RmTtu2GjmhElZ-yN2rJF4n8XL2--bxvo",
+              "modified": "2025-08-23T16:52:17.725Z",
+              "size": "N/A",
+              "webViewLink": "https://drive.google.com/drive/folders/1RmTtu2GjmhElZ-yN2rJF4n8XL2--bxvo",
+              "description": "",
+              "path": "/611-Fly-Team/611_Work_Sheets",
+              "type": "folder",
+              "contents": {
+                "folders": [
+                  {
+                    "name": "Live_Sheets",
+                    "id": "1tiCdW-x2j_5kGzparFv1XAWoWMFhNjn9",
+                    "modified": "2025-01-14T19:07:48.380Z",
+                    "size": "N/A",
+                    "webViewLink": "https://drive.google.com/drive/folders/1tiCdW-x2j_5kGzparFv1XAWoWMFhNjn9",
+                    "description": "",
+                    "path": "/611-Fly-Team/611_Work_Sheets/Live_Sheets",
+                    "type": "folder",
+                    "contents": {
+                      "folders": [],
+                      "files": [],
+                      "total_items": 0
+                    }
+                  },
+                  {
+                    "name": "Completely_Finished_Sheets*",
+                    "id": "1KUaR2N6lIXuK4sJP-0HnLem6MBOU5Km8",
+                    "modified": "2025-01-14T18:30:39.988Z",
+                    "size": "N/A",
+                    "webViewLink": "https://drive.google.com/drive/folders/1KUaR2N6lIXuK4sJP-0HnLem6MBOU5Km8",
+                    "description": "",
+                    "path": "/611-Fly-Team/611_Work_Sheets/Completely_Finished_Sheets*",
+                    "type": "folder",
+                    "contents": {
+                      "folders": [
+                        {
+                          "name": "Original_Sheets",
+                          "id": "1Ik-irpo7AlUKCJtYc2uFR8EmSXtb4d5s",
+                          "modified": "2025-01-14T18:21:29.636Z",
+                          "size": "N/A",
+                          "webViewLink": "https://drive.google.com/drive/folders/1Ik-irpo7AlUKCJtYc2uFR8EmSXtb4d5s",
+                          "description": "",
+                          "path": "/611-Fly-Team/611_Work_Sheets/Completely_Finished_Sheets*/Original_Sheets",
+                          "type": "folder",
+                          "contents": {
+                            "folders": [],
+                            "files": [
+                              {
+                                "name": "Copy of proofread_tooSmall_clean_up",
+                                "id": "1-0vvEXTSIxtcfzrXPuw4Z3tmjMibXw8zae8eA-6n0Xw",
+                                "modified": "2025-01-14T18:23:36.759Z",
+                                "size": "5666",
+                                "webViewLink": "https://docs.google.com/spreadsheets/d/1-0vvEXTSIxtcfzrXPuw4Z3tmjMibXw8zae8eA-6n0Xw/edit?usp=drivesdk",
+                                "description": "",
+                                "path": "/611-Fly-Team/611_Work_Sheets/Completely_Finished_Sheets*/Original_Sheets/Copy of proofread_tooSmall_clean_up",
+                                "type": "file",
+                                "file_type": "Google Sheet"
+                              }
+                            ],
+                            "total_items": 1
+                          }
+                        }
+                      ],
+                      "files": [
+                        {
+                          "name": "Somas_OL_L_Edge_25001-30000",
+                          "id": "1bK2Z2OuZl_jiNo7mLUsG0AyTonUXrtOuMvXsxzmwU-Y",
+                          "modified": "2025-12-04T01:45:08.111Z",
+                          "size": "173277",
+                          "webViewLink": "https://docs.google.com/spreadsheets/d/1bK2Z2OuZl_jiNo7mLUsG0AyTonUXrtOuMvXsxzmwU-Y/edit?usp=drivesdk",
+                          "description": "",
+                          "path": "/611-Fly-Team/611_Work_Sheets/Completely_Finished_Sheets*/Somas_OL_L_Edge_25001-30000",
+                          "type": "file",
+                          "file_type": "Google Sheet"
+                        },
+                        {
+                          "name": "Somas_OL_L_Edge_15001-20000",
+                          "id": "1aE_Mc0CG-zVebs6c1V4Su2c9wLElFnltcb35URMHByE",
+                          "modified": "2025-12-02T06:01:16.516Z",
+                          "size": "158600",
+                          "webViewLink": "https://docs.google.com/spreadsheets/d/1aE_Mc0CG-zVebs6c1V4Su2c9wLElFnltcb35URMHByE/edit?usp=drivesdk",
+                          "description": "",
+                          "path": "/611-Fly-Team/611_Work_Sheets/Completely_Finished_Sheets*/Somas_OL_L_Edge_15001-20000",
+                          "type": "file",
+                          "file_type": "Google Sheet"
+                        },
+                        {
+                          "name": "BANCv495_10001-15000_unproofread_pre_root_ids_with_100-200_PREsynapses_CentralBrain",
+                          "id": "112AZOiJmJ_zzeS57nBJ05d0kedtKrWzzFrz6ULsoeqQ",
+                          "modified": "2025-12-02T05:51:47.184Z",
+                          "size": "185914",
+                          "webViewLink": "https://docs.google.com/spreadsheets/d/112AZOiJmJ_zzeS57nBJ05d0kedtKrWzzFrz6ULsoeqQ/edit?usp=drivesdk",
+                          "description": "",
+                          "path": "/611-Fly-Team/611_Work_Sheets/Completely_Finished_Sheets*/BANCv495_10001-15000_unproofread_pre_root_ids_with_100-200_PREsynapses_CentralBrain",
+                          "type": "file",
+                          "file_type": "Google Sheet"
+                        },
+                        {
+                          "name": "unproofread_segments_with_200+_synapses_in_central_brain_materialization_v365",
+                          "id": "1fymiHta-63Ch0UpoAuyDJdQsMuWjSaHRo2XSxoe9XMM",
+                          "modified": "2025-12-02T05:34:01.956Z",
+                          "size": "787247",
+                          "webViewLink": "https://docs.google.com/spreadsheets/d/1fymiHta-63Ch0UpoAuyDJdQsMuWjSaHRo2XSxoe9XMM/edit?usp=drivesdk",
+                          "description": "",
+                          "path": "/611-Fly-Team/611_Work_Sheets/Completely_Finished_Sheets*/unproofread_segments_with_200+_synapses_in_central_brain_materialization_v365",
+                          "type": "file",
+                          "file_type": "Google Sheet"
+                        },
+                        {
+                          "name": "BANCv495_30001-34523_unproofread_pre_root_ids_with_100-200_PREsynapses_CentralBrain",
+                          "id": "1I3YCd3AcvCVXU_EVS00FytVnfyQpmKWMm2S53oiid7U",
+                          "modified": "2025-09-19T00:59:59.071Z",
+                          "size": "167963",
+                          "webViewLink": "https://docs.google.com/spreadsheets/d/1I3YCd3AcvCVXU_EVS00FytVnfyQpmKWMm2S53oiid7U/edit?usp=drivesdk",
+                          "description": "",
+                          "path": "/611-Fly-Team/611_Work_Sheets/Completely_Finished_Sheets*/BANCv495_30001-34523_unproofread_pre_root_ids_with_100-200_PREsynapses_CentralBrain",
+                          "type": "file",
+                          "file_type": "Google Sheet"
+                        },
+                        {
+                          "name": "Optic_Lobe_Left_501-1000_presynapse-fragments",
+                          "id": "1NVzale9RtO74igkLmYGbl7OXbPWlwdx1t6e95mVixDU",
+                          "modified": "2025-09-18T07:23:05.641Z",
+                          "size": "241769",
+                          "webViewLink": "https://docs.google.com/spreadsheets/d/1NVzale9RtO74igkLmYGbl7OXbPWlwdx1t6e95mVixDU/edit?usp=drivesdk",
+                          "description": "",
+                          "path": "/611-Fly-Team/611_Work_Sheets/Completely_Finished_Sheets*/Optic_Lobe_Left_501-1000_presynapse-fragments",
+                          "type": "file",
+                          "file_type": "Google Sheet"
+                        },
+                        {
+                          "name": "Somas_OL_L_Edge_20001-25000",
+                          "id": "1ajqOgfpAM7_itusqj5sj-G8ku8M5ODMqb3FthyQqf4g",
+                          "modified": "2025-09-18T06:05:42.637Z",
+                          "size": "171513",
+                          "webViewLink": "https://docs.google.com/spreadsheets/d/1ajqOgfpAM7_itusqj5sj-G8ku8M5ODMqb3FthyQqf4g/edit?usp=drivesdk",
+                          "description": "",
+                          "path": "/611-Fly-Team/611_Work_Sheets/Completely_Finished_Sheets*/Somas_OL_L_Edge_20001-25000",
+                          "type": "file",
+                          "file_type": "Google Sheet"
+                        },
+                        {
+                          "name": "Somas_OL_L_Edge_30001-34583",
+                          "id": "1UORfZpc8AhSqhjlYrtyjFxPFsOxPEJG8P5JhwFwp0lQ",
+                          "modified": "2025-09-10T17:07:16.629Z",
+                          "size": "158057",
+                          "webViewLink": "https://docs.google.com/spreadsheets/d/1UORfZpc8AhSqhjlYrtyjFxPFsOxPEJG8P5JhwFwp0lQ/edit?usp=drivesdk",
+                          "description": "",
+                          "path": "/611-Fly-Team/611_Work_Sheets/Completely_Finished_Sheets*/Somas_OL_L_Edge_30001-34583",
+                          "type": "file",
+                          "file_type": "Google Sheet"
+                        },
+                        {
+                          "name": "Somas_OL_L_Edge_5001-10000",
+                          "id": "1cdV9Z8OHoIyaj73J-DHeCOUo_eaHdMls8GpyAVie52w",
+                          "modified": "2025-08-27T14:19:15.842Z",
+                          "size": "174241",
+                          "webViewLink": "https://docs.google.com/spreadsheets/d/1cdV9Z8OHoIyaj73J-DHeCOUo_eaHdMls8GpyAVie52w/edit?usp=drivesdk",
+                          "description": "",
+                          "path": "/611-Fly-Team/611_Work_Sheets/Completely_Finished_Sheets*/Somas_OL_L_Edge_5001-10000",
+                          "type": "file",
+                          "file_type": "Google Sheet"
+                        },
+                        {
+                          "name": "central_brain_nblast_scores_sorted",
+                          "id": "1mrdXb_JSncUyYL6GhNxsUq-xa1W78H-IOyPtm8lPukU",
+                          "modified": "2025-07-07T21:06:41.170Z",
+                          "size": "356081",
+                          "webViewLink": "https://docs.google.com/spreadsheets/d/1mrdXb_JSncUyYL6GhNxsUq-xa1W78H-IOyPtm8lPukU/edit?usp=drivesdk",
+                          "description": "",
+                          "path": "/611-Fly-Team/611_Work_Sheets/Completely_Finished_Sheets*/central_brain_nblast_scores_sorted",
+                          "type": "file",
+                          "file_type": "Google Sheet"
+                        },
+                        {
+                          "name": "2024-10-29_banc_tracing_issues",
+                          "id": "1MW6tG5jhkY-8QjwKfFo-8WYEwByUSa-5pLyuTOMUFW4",
+                          "modified": "2025-07-07T20:34:22.638Z",
+                          "size": "141804",
+                          "webViewLink": "https://docs.google.com/spreadsheets/d/1MW6tG5jhkY-8QjwKfFo-8WYEwByUSa-5pLyuTOMUFW4/edit?usp=drivesdk",
+                          "description": "",
+                          "path": "/611-Fly-Team/611_Work_Sheets/Completely_Finished_Sheets*/2024-10-29_banc_tracing_issues",
+                          "type": "file",
+                          "file_type": "Google Sheet"
+                        },
+                        {
+                          "name": "Somas_OL_L_Edge_10001-15000",
+                          "id": "1TdtrfxDw1rAUJ_6uyhqMXtAQhoJpJ-q10hHbj_j90Eg",
+                          "modified": "2025-06-13T01:31:41.227Z",
+                          "size": "171249",
+                          "webViewLink": "https://docs.google.com/spreadsheets/d/1TdtrfxDw1rAUJ_6uyhqMXtAQhoJpJ-q10hHbj_j90Eg/edit?usp=drivesdk",
+                          "description": "",
+                          "path": "/611-Fly-Team/611_Work_Sheets/Completely_Finished_Sheets*/Somas_OL_L_Edge_10001-15000",
+                          "type": "file",
+                          "file_type": "Google Sheet"
+                        },
+                        {
+                          "name": "vnc_nblast_scores_sorted",
+                          "id": "1KMFFlMytVZvZ7bJXX6eS9LeA_HrMC5HCV_uNIsfG6GI",
+                          "modified": "2025-05-27T19:00:11.105Z",
+                          "size": "88003",
+                          "webViewLink": "https://docs.google.com/spreadsheets/d/1KMFFlMytVZvZ7bJXX6eS9LeA_HrMC5HCV_uNIsfG6GI/edit?usp=drivesdk",
+                          "description": "",
+                          "path": "/611-Fly-Team/611_Work_Sheets/Completely_Finished_Sheets*/vnc_nblast_scores_sorted",
+                          "type": "file",
+                          "file_type": "Google Sheet"
+                        },
+                        {
+                          "name": "unproofread_segments_with_200+_synapses_in_vnc_materialization_v365",
+                          "id": "1qbWlYkJHcL_ssJU6516iItxKmtbNQlZeYCnwLO_kQnI",
+                          "modified": "2025-05-27T18:56:56.370Z",
+                          "size": "304047",
+                          "webViewLink": "https://docs.google.com/spreadsheets/d/1qbWlYkJHcL_ssJU6516iItxKmtbNQlZeYCnwLO_kQnI/edit?usp=drivesdk",
+                          "description": "",
+                          "path": "/611-Fly-Team/611_Work_Sheets/Completely_Finished_Sheets*/unproofread_segments_with_200+_synapses_in_vnc_materialization_v365",
+                          "type": "file",
+                          "file_type": "Google Sheet"
+                        },
+                        {
+                          "name": "sensory_needs_tracing_Nov_25",
+                          "id": "1uyakw2HComNHsqVbK5pm9jrbEcKacQYxX5utN3yvj_8",
+                          "modified": "2025-05-27T18:55:09.337Z",
+                          "size": "294273",
+                          "webViewLink": "https://docs.google.com/spreadsheets/d/1uyakw2HComNHsqVbK5pm9jrbEcKacQYxX5utN3yvj_8/edit?usp=drivesdk",
+                          "description": "",
+                          "path": "/611-Fly-Team/611_Work_Sheets/Completely_Finished_Sheets*/sensory_needs_tracing_Nov_25",
+                          "type": "file",
+                          "file_type": "Google Sheet"
+                        },
+                        {
+                          "name": "unproofread_somas_sorted_by_size_CB_and_VNC",
+                          "id": "19_vhQeS6E7ukChXs9JAq7LDYzgLtAT95_Cs_kJF9eeg",
+                          "modified": "2025-05-27T18:54:53.402Z",
+                          "size": "171332",
+                          "webViewLink": "https://docs.google.com/spreadsheets/d/19_vhQeS6E7ukChXs9JAq7LDYzgLtAT95_Cs_kJF9eeg/edit?usp=drivesdk",
+                          "description": "",
+                          "path": "/611-Fly-Team/611_Work_Sheets/Completely_Finished_Sheets*/unproofread_somas_sorted_by_size_CB_and_VNC",
+                          "type": "file",
+                          "file_type": "Google Sheet"
+                        },
+                        {
+                          "name": "54K_200+_Syn_Obj_1",
+                          "id": "130u_r8W_Z4qZqWENU-vLL1HIrQQnDvC69btWDRG35Qc",
+                          "modified": "2025-05-27T18:54:16.615Z",
+                          "size": "154197",
+                          "webViewLink": "https://docs.google.com/spreadsheets/d/130u_r8W_Z4qZqWENU-vLL1HIrQQnDvC69btWDRG35Qc/edit?usp=drivesdk",
+                          "description": "",
+                          "path": "/611-Fly-Team/611_Work_Sheets/Completely_Finished_Sheets*/54K_200+_Syn_Obj_1",
+                          "type": "file",
+                          "file_type": "Google Sheet"
+                        },
+                        {
+                          "name": "54K_238+_Syn_Obj_2",
+                          "id": "1yvky7BTteB-96EoloJx4gCSkQZ6PRYBJU6s1dlmlgCM",
+                          "modified": "2025-05-27T18:53:58.301Z",
+                          "size": "187429",
+                          "webViewLink": "https://docs.google.com/spreadsheets/d/1yvky7BTteB-96EoloJx4gCSkQZ6PRYBJU6s1dlmlgCM/edit?usp=drivesdk",
+                          "description": "",
+                          "path": "/611-Fly-Team/611_Work_Sheets/Completely_Finished_Sheets*/54K_238+_Syn_Obj_2",
+                          "type": "file",
+                          "file_type": "Google Sheet"
+                        },
+                        {
+                          "name": "54K_238+_Syn_Obj_3",
+                          "id": "1luGBm0qJNVRewY69ZLth8Z2OnQb3uf217nyPJex-o_4",
+                          "modified": "2025-05-27T18:53:51.680Z",
+                          "size": "185958",
+                          "webViewLink": "https://docs.google.com/spreadsheets/d/1luGBm0qJNVRewY69ZLth8Z2OnQb3uf217nyPJex-o_4/edit?usp=drivesdk",
+                          "description": "",
+                          "path": "/611-Fly-Team/611_Work_Sheets/Completely_Finished_Sheets*/54K_238+_Syn_Obj_3",
+                          "type": "file",
+                          "file_type": "Google Sheet"
+                        },
+                        {
+                          "name": "54K_200+_Syn_Obj_4",
+                          "id": "13xoC23R4HIBQCbTJ4x-nRB885lQ9iHASBprZyP_UK04",
+                          "modified": "2025-05-27T18:53:42.810Z",
+                          "size": "187322",
+                          "webViewLink": "https://docs.google.com/spreadsheets/d/13xoC23R4HIBQCbTJ4x-nRB885lQ9iHASBprZyP_UK04/edit?usp=drivesdk",
+                          "description": "",
+                          "path": "/611-Fly-Team/611_Work_Sheets/Completely_Finished_Sheets*/54K_200+_Syn_Obj_4",
+                          "type": "file",
+                          "file_type": "Google Sheet"
+                        },
+                        {
+                          "name": "100-200_synapses_CB-VNC",
+                          "id": "1-YR9H3NQKoQo5quIbR6-9bSl138UJj01QwGP28G7jaA",
+                          "modified": "2025-05-27T18:53:28.112Z",
+                          "size": "157781",
+                          "webViewLink": "https://docs.google.com/spreadsheets/d/1-YR9H3NQKoQo5quIbR6-9bSl138UJj01QwGP28G7jaA/edit?usp=drivesdk",
+                          "description": "",
+                          "path": "/611-Fly-Team/611_Work_Sheets/Completely_Finished_Sheets*/100-200_synapses_CB-VNC",
+                          "type": "file",
+                          "file_type": "Google Sheet"
+                        },
+                        {
+                          "name": "BANCv484_unproofread_pre_root_ids_with_100-200_PREsynapses_VNC",
+                          "id": "1eyKVSB14tquuWVa31HEfwwhZSrT2LHmOCqDnCqiuaco",
+                          "modified": "2025-05-27T18:53:14.292Z",
+                          "size": "322228",
+                          "webViewLink": "https://docs.google.com/spreadsheets/d/1eyKVSB14tquuWVa31HEfwwhZSrT2LHmOCqDnCqiuaco/edit?usp=drivesdk",
+                          "description": "",
+                          "path": "/611-Fly-Team/611_Work_Sheets/Completely_Finished_Sheets*/BANCv484_unproofread_pre_root_ids_with_100-200_PREsynapses_VNC",
+                          "type": "file",
+                          "file_type": "Google Sheet"
+                        },
+                        {
+                          "name": "BANCv495_1-5000_unproofread_pre_root_ids_with_100-200_PREsynapses_CentralBrain",
+                          "id": "1vAVF_T3gNXfJ4Jd_-x7tngKTkDZEMsKjSj5lWimWwWE",
+                          "modified": "2025-05-27T18:53:06.889Z",
+                          "size": "185344",
+                          "webViewLink": "https://docs.google.com/spreadsheets/d/1vAVF_T3gNXfJ4Jd_-x7tngKTkDZEMsKjSj5lWimWwWE/edit?usp=drivesdk",
+                          "description": "",
+                          "path": "/611-Fly-Team/611_Work_Sheets/Completely_Finished_Sheets*/BANCv495_1-5000_unproofread_pre_root_ids_with_100-200_PREsynapses_CentralBrain",
+                          "type": "file",
+                          "file_type": "Google Sheet"
+                        },
+                        {
+                          "name": "BANCv495_5001-10000_unproofread_pre_root_ids_with_100-200_PREsynapses_CentralBrain",
+                          "id": "1CcZAVm4YmRsKUfP2noWZe8jelAYP_ADi56ap0fPj_-Q",
+                          "modified": "2025-05-27T18:52:57.632Z",
+                          "size": "186256",
+                          "webViewLink": "https://docs.google.com/spreadsheets/d/1CcZAVm4YmRsKUfP2noWZe8jelAYP_ADi56ap0fPj_-Q/edit?usp=drivesdk",
+                          "description": "",
+                          "path": "/611-Fly-Team/611_Work_Sheets/Completely_Finished_Sheets*/BANCv495_5001-10000_unproofread_pre_root_ids_with_100-200_PREsynapses_CentralBrain",
+                          "type": "file",
+                          "file_type": "Google Sheet"
+                        },
+                        {
+                          "name": "BANCv495_15001-20000_unproofread_pre_root_ids_with_100-200_PREsynapses_CentralBrain",
+                          "id": "1hyyz0G2Qmbc5e4keO509039V6ZD0bbvP5u4BRPToR2o",
+                          "modified": "2025-05-27T18:52:40.892Z",
+                          "size": "187876",
+                          "webViewLink": "https://docs.google.com/spreadsheets/d/1hyyz0G2Qmbc5e4keO509039V6ZD0bbvP5u4BRPToR2o/edit?usp=drivesdk",
+                          "description": "",
+                          "path": "/611-Fly-Team/611_Work_Sheets/Completely_Finished_Sheets*/BANCv495_15001-20000_unproofread_pre_root_ids_with_100-200_PREsynapses_CentralBrain",
+                          "type": "file",
+                          "file_type": "Google Sheet"
+                        },
+                        {
+                          "name": "BANCv495_20001-25000_unproofread_pre_root_ids_with_100-200_PREsynapses_CentralBrain",
+                          "id": "1SvgmrdWpHJTTftaXrag1jh0iokaXSJm-e5SVUfGFnFk",
+                          "modified": "2025-05-27T18:52:32.997Z",
+                          "size": "175745",
+                          "webViewLink": "https://docs.google.com/spreadsheets/d/1SvgmrdWpHJTTftaXrag1jh0iokaXSJm-e5SVUfGFnFk/edit?usp=drivesdk",
+                          "description": "",
+                          "path": "/611-Fly-Team/611_Work_Sheets/Completely_Finished_Sheets*/BANCv495_20001-25000_unproofread_pre_root_ids_with_100-200_PREsynapses_CentralBrain",
+                          "type": "file",
+                          "file_type": "Google Sheet"
+                        },
+                        {
+                          "name": "BANCv495_25001-30000_unproofread_pre_root_ids_with_100-200_PREsynapses_CentralBrain",
+                          "id": "1X6dxTSuZwCkuhUqL829L2YcXiAI2HMQUO7MW4M0ina4",
+                          "modified": "2025-05-27T18:52:24.778Z",
+                          "size": "175263",
+                          "webViewLink": "https://docs.google.com/spreadsheets/d/1X6dxTSuZwCkuhUqL829L2YcXiAI2HMQUO7MW4M0ina4/edit?usp=drivesdk",
+                          "description": "",
+                          "path": "/611-Fly-Team/611_Work_Sheets/Completely_Finished_Sheets*/BANCv495_25001-30000_unproofread_pre_root_ids_with_100-200_PREsynapses_CentralBrain",
+                          "type": "file",
+                          "file_type": "Google Sheet"
+                        },
+                        {
+                          "name": "Somas_Left_Optic_Lobe_Inside",
+                          "id": "10oKgGb5QqNz03VZAfjjktPk7fXGbNhs3SSOIvUCiSso",
+                          "modified": "2025-05-27T18:51:42.040Z",
+                          "size": "80057",
+                          "webViewLink": "https://docs.google.com/spreadsheets/d/10oKgGb5QqNz03VZAfjjktPk7fXGbNhs3SSOIvUCiSso/edit?usp=drivesdk",
+                          "description": "",
+                          "path": "/611-Fly-Team/611_Work_Sheets/Completely_Finished_Sheets*/Somas_Left_Optic_Lobe_Inside",
+                          "type": "file",
+                          "file_type": "Google Sheet"
+                        },
+                        {
+                          "name": "Optic_Lobe_Left_2001-3311_Presynapses",
+                          "id": "1_u8DwKAAXmn9VYKe6A5TtRTq6hLyQaVlENXexf4JQjE",
+                          "modified": "2025-05-27T18:46:54.543Z",
+                          "size": "10823",
+                          "webViewLink": "https://docs.google.com/spreadsheets/d/1_u8DwKAAXmn9VYKe6A5TtRTq6hLyQaVlENXexf4JQjE/edit?usp=drivesdk",
+                          "description": "",
+                          "path": "/611-Fly-Team/611_Work_Sheets/Completely_Finished_Sheets*/Optic_Lobe_Left_2001-3311_Presynapses",
+                          "type": "file",
+                          "file_type": "Google Sheet"
+                        },
+                        {
+                          "name": "Optic_Lobe_Left_1001-2000-presynapse_fragments",
+                          "id": "1lY1aCTD4VjzSeo7-wCZa2CmMD2_aIElU51LLHU199bo",
+                          "modified": "2025-05-27T18:46:16.905Z",
+                          "size": "78824",
+                          "webViewLink": "https://docs.google.com/spreadsheets/d/1lY1aCTD4VjzSeo7-wCZa2CmMD2_aIElU51LLHU199bo/edit?usp=drivesdk",
+                          "description": "",
+                          "path": "/611-Fly-Team/611_Work_Sheets/Completely_Finished_Sheets*/Optic_Lobe_Left_1001-2000-presynapse_fragments",
+                          "type": "file",
+                          "file_type": "Google Sheet"
+                        },
+                        {
+                          "name": "Somas_OL_L_Edge_1-5000",
+                          "id": "1xINsR30OSn2h4Jg9DYOk1kNN-mhNTn1jbw-wnqz940o",
+                          "modified": "2025-05-27T18:46:01.795Z",
+                          "size": "174919",
+                          "webViewLink": "https://docs.google.com/spreadsheets/d/1xINsR30OSn2h4Jg9DYOk1kNN-mhNTn1jbw-wnqz940o/edit?usp=drivesdk",
+                          "description": "",
+                          "path": "/611-Fly-Team/611_Work_Sheets/Completely_Finished_Sheets*/Somas_OL_L_Edge_1-5000",
+                          "type": "file",
+                          "file_type": "Google Sheet"
+                        },
+                        {
+                          "name": "54K_238+_Syn_Obj_3_review",
+                          "id": "1xsg2uZ8hVsnF7gJKZZrrc9UdMi1qieLD3S8GgL7HksI",
+                          "modified": "2025-02-28T05:01:17.648Z",
+                          "size": "11886",
+                          "webViewLink": "https://docs.google.com/spreadsheets/d/1xsg2uZ8hVsnF7gJKZZrrc9UdMi1qieLD3S8GgL7HksI/edit?usp=drivesdk",
+                          "description": "",
+                          "path": "/611-Fly-Team/611_Work_Sheets/Completely_Finished_Sheets*/54K_238+_Syn_Obj_3_review",
+                          "type": "file",
+                          "file_type": "Google Sheet"
+                        },
+                        {
+                          "name": "Copy of v274_unproofread_OL-RightBox10_group2 Because_can't Edit",
+                          "id": "1VWopt8vou9h4SKjGR3DZU-slULUKFW5g8tSpeLp3w14",
+                          "modified": "2025-02-05T21:13:09.892Z",
+                          "size": "154595",
+                          "webViewLink": "https://docs.google.com/spreadsheets/d/1VWopt8vou9h4SKjGR3DZU-slULUKFW5g8tSpeLp3w14/edit?usp=drivesdk",
+                          "description": "",
+                          "path": "/611-Fly-Team/611_Work_Sheets/Completely_Finished_Sheets*/Copy of v274_unproofread_OL-RightBox10_group2 Because_can't Edit",
+                          "type": "file",
+                          "file_type": "Google Sheet"
+                        }
+                      ],
+                      "total_items": 35
+                    }
+                  }
+                ],
+                "files": [],
+                "total_items": 37
+              }
+            }
+          ],
+          "files": [],
+          "total_items": 42
+        }
+      },
+      {
+        "name": "Sandbox",
+        "id": "1BrZnV9pMxl-pckmt9fXZPfp0OluQuBCF",
+        "modified": "2025-12-04T00:36:17.747Z",
+        "size": "N/A",
+        "webViewLink": "https://drive.google.com/drive/folders/1BrZnV9pMxl-pckmt9fXZPfp0OluQuBCF",
+        "description": "",
+        "path": "/Sandbox",
+        "type": "folder",
+        "contents": {
+          "folders": [
+            {
+              "name": "Duplicated-Files",
+              "id": "10tNQ_nq3iw8_bikyP0cZhnKcMHX_zZKC",
+              "modified": "2025-12-04T00:51:03.197Z",
+              "size": "N/A",
+              "webViewLink": "https://drive.google.com/drive/folders/10tNQ_nq3iw8_bikyP0cZhnKcMHX_zZKC",
+              "description": "",
+              "path": "/Sandbox/Duplicated-Files",
+              "type": "folder",
+              "contents": {
+                "folders": [],
+                "files": [
+                  {
+                    "name": "CKS_Copy of New_UPDATED_Can't_Fix_Mega_Sheet_For_Cave_Aug_27",
+                    "id": "1vZPDN8FTjVBTLi6vb6KaoIxIyGXHfWG1K5bwQec-f10",
+                    "modified": "2025-08-28T01:50:12.059Z",
+                    "size": "2081215",
+                    "webViewLink": "https://docs.google.com/spreadsheets/d/1vZPDN8FTjVBTLi6vb6KaoIxIyGXHfWG1K5bwQec-f10/edit?usp=drivesdk",
+                    "description": "",
+                    "path": "/Sandbox/Duplicated-Files/CKS_Copy of New_UPDATED_Can't_Fix_Mega_Sheet_For_Cave_Aug_27",
+                    "type": "file",
+                    "file_type": "Google Sheet"
+                  },
+                  {
+                    "name": "Copy of New_UPDATED_Can't_Fix_Mega_Sheet_For_Cave_Aug_27_CKS-version",
+                    "id": "1_Oo3JwFaZ0rq9_BspNxz4Bxj8V2kVPr622BkqfzJBJc",
+                    "modified": "2025-08-27T18:59:09.798Z",
+                    "size": "1636940",
+                    "webViewLink": "https://docs.google.com/spreadsheets/d/1_Oo3JwFaZ0rq9_BspNxz4Bxj8V2kVPr622BkqfzJBJc/edit?usp=drivesdk",
+                    "description": "",
+                    "path": "/Sandbox/Duplicated-Files/Copy of New_UPDATED_Can't_Fix_Mega_Sheet_For_Cave_Aug_27_CKS-version",
+                    "type": "file",
+                    "file_type": "Google Sheet"
+                  },
+                  {
+                    "name": "Copy of Tracer Project Request Form",
+                    "id": "113OXNPOG-ym30V7h2SCcTl3YJsqRtJiwyHfBmU8heZE",
+                    "modified": "2025-07-29T18:12:03.304Z",
+                    "size": "1024",
+                    "webViewLink": "https://docs.google.com/forms/d/113OXNPOG-ym30V7h2SCcTl3YJsqRtJiwyHfBmU8heZE/edit?usp=drivesdk",
+                    "description": "",
+                    "path": "/Sandbox/Duplicated-Files/Copy of Tracer Project Request Form",
+                    "type": "file",
+                    "file_type": "VND.GOOGLE-APPS.FORM"
+                  },
+                  {
+                    "name": "Copy of Feedback on BANC manuscript",
+                    "id": "1IT57hDJsKaQtwS210aZEQnUyEytSldMWSCumCUqIsVk",
+                    "modified": "2025-07-28T20:39:36.217Z",
+                    "size": "4804",
+                    "webViewLink": "https://docs.google.com/document/d/1IT57hDJsKaQtwS210aZEQnUyEytSldMWSCumCUqIsVk/edit?usp=drivesdk",
+                    "description": "",
+                    "path": "/Sandbox/Duplicated-Files/Copy of Feedback on BANC manuscript",
+                    "type": "file",
+                    "file_type": "Google Doc"
+                  },
+                  {
+                    "name": "Copy of AN/DN NBLAST left/right comparison proofreading flags",
+                    "id": "1rvWFB2JKE3K3gDUzole6cc9StMVp0dKpCh4B9jvdfDI",
+                    "modified": "2025-07-07T20:32:02.825Z",
+                    "size": "79274",
+                    "webViewLink": "https://docs.google.com/spreadsheets/d/1rvWFB2JKE3K3gDUzole6cc9StMVp0dKpCh4B9jvdfDI/edit?usp=drivesdk",
+                    "description": "",
+                    "path": "/Sandbox/Duplicated-Files/Copy of AN/DN NBLAST left/right comparison proofreading flags",
+                    "type": "file",
+                    "file_type": "Google Sheet"
+                  },
+                  {
+                    "name": "Copy of proofread_Princeton_250527",
+                    "id": "1KUnO12IgxKZ1FAEYtwbcCtlwZwmyxGQfSN2Yf1_C9Tw",
+                    "modified": "2025-06-26T16:09:23.849Z",
+                    "size": "1363193",
+                    "webViewLink": "https://docs.google.com/spreadsheets/d/1KUnO12IgxKZ1FAEYtwbcCtlwZwmyxGQfSN2Yf1_C9Tw/edit?usp=drivesdk",
+                    "description": "",
+                    "path": "/Sandbox/Duplicated-Files/Copy of proofread_Princeton_250527",
+                    "type": "file",
+                    "file_type": "Google Sheet"
+                  },
+                  {
+                    "name": "Ben's Copy of proofread_Princeton_250527",
+                    "id": "1OuSwB3PcQ3XkIcINX2ZTTPHTtCgiO979WHaZkGJ5qfI",
+                    "modified": "2025-06-17T16:19:22.608Z",
+                    "size": "1130715",
+                    "webViewLink": "https://docs.google.com/spreadsheets/d/1OuSwB3PcQ3XkIcINX2ZTTPHTtCgiO979WHaZkGJ5qfI/edit?usp=drivesdk",
+                    "description": "",
+                    "path": "/Sandbox/Duplicated-Files/Ben's Copy of proofread_Princeton_250527",
+                    "type": "file",
+                    "file_type": "Google Sheet"
+                  },
+                  {
+                    "name": "BENS_COPY_OF_BANC_proofreading_MasterSheet_FOR_STATS",
+                    "id": "1n3AyhiWNZ1KbAH-CIut2sQTO_zV9aZUJyPQDJFZTTGA",
+                    "modified": "2025-05-20T16:45:30.482Z",
+                    "size": "9681792",
+                    "webViewLink": "https://docs.google.com/spreadsheets/d/1n3AyhiWNZ1KbAH-CIut2sQTO_zV9aZUJyPQDJFZTTGA/edit?usp=drivesdk",
+                    "description": "",
+                    "path": "/Sandbox/Duplicated-Files/BENS_COPY_OF_BANC_proofreading_MasterSheet_FOR_STATS",
+                    "type": "file",
+                    "file_type": "Google Sheet"
+                  },
+                  {
+                    "name": "Copy of Ben's Master Status Sheet_2025_May",
+                    "id": "1QuYR5WG30Jp-wohxQwQQjofXTJs9iIN9IC8psbljPZ4",
+                    "modified": "2025-05-14T16:10:16.754Z",
+                    "size": "64230",
+                    "webViewLink": "https://docs.google.com/spreadsheets/d/1QuYR5WG30Jp-wohxQwQQjofXTJs9iIN9IC8psbljPZ4/edit?usp=drivesdk",
+                    "description": "",
+                    "path": "/Sandbox/Duplicated-Files/Copy of Ben's Master Status Sheet_2025_May",
+                    "type": "file",
+                    "file_type": "Google Sheet"
+                  },
+                  {
+                    "name": "Copy of UPDATED_Can't_Fix_Mega_Sheet_May_2025_AS_A_BACKUP",
+                    "id": "1SeIO34S_a8EOIHiNwMVTRRH5roXzKyF55G4XTaB0Les",
+                    "modified": "2025-05-13T20:49:31.664Z",
+                    "size": "1568434",
+                    "webViewLink": "https://docs.google.com/spreadsheets/d/1SeIO34S_a8EOIHiNwMVTRRH5roXzKyF55G4XTaB0Les/edit?usp=drivesdk",
+                    "description": "",
+                    "path": "/Sandbox/Duplicated-Files/Copy of UPDATED_Can't_Fix_Mega_Sheet_May_2025_AS_A_BACKUP",
+                    "type": "file",
+                    "file_type": "Google Sheet"
+                  },
+                  {
+                    "name": "Copy of Can't_Fix_Mega_Sheet_forArie",
+                    "id": "1EP2t22-aWDg71ACQ4Lp-WIOnBJUMANO8mn88uoRYnEc",
+                    "modified": "2025-05-07T20:34:12.648Z",
+                    "size": "525787",
+                    "webViewLink": "https://docs.google.com/spreadsheets/d/1EP2t22-aWDg71ACQ4Lp-WIOnBJUMANO8mn88uoRYnEc/edit?usp=drivesdk",
+                    "description": "",
+                    "path": "/Sandbox/Duplicated-Files/Copy of Can't_Fix_Mega_Sheet_forArie",
+                    "type": "file",
+                    "file_type": "Google Sheet"
+                  }
+                ],
+                "total_items": 11
+              }
+            },
+            {
+              "name": "Exports",
+              "id": "1j_jge6Z4ARLBYg4lK6KeejlMbtUkbT9g",
+              "modified": "2025-12-04T00:36:10.324Z",
+              "size": "N/A",
+              "webViewLink": "https://drive.google.com/drive/folders/1j_jge6Z4ARLBYg4lK6KeejlMbtUkbT9g",
+              "description": "",
+              "path": "/Sandbox/Exports",
+              "type": "folder",
+              "contents": {
+                "folders": [
+                  {
+                    "name": "Search Results",
+                    "id": "1UeK_6_1NSiwNvKvxNlTnVwSp-aWoSX73",
+                    "modified": "2025-06-25T16:51:22.134Z",
+                    "size": "N/A",
+                    "webViewLink": "https://drive.google.com/drive/folders/1UeK_6_1NSiwNvKvxNlTnVwSp-aWoSX73",
+                    "description": "",
+                    "path": "/Sandbox/Exports/Search Results",
+                    "type": "folder",
+                    "contents": {
+                      "folders": [],
+                      "files": [
+                        {
+                          "name": "Number Search Results",
+                          "id": "18nUdbq_zpXoTocpQp3owu4Bpwwb6H-hN2MI3kwRTu7k",
+                          "modified": "2025-08-23T16:45:25.453Z",
+                          "size": "3773",
+                          "webViewLink": "https://docs.google.com/spreadsheets/d/18nUdbq_zpXoTocpQp3owu4Bpwwb6H-hN2MI3kwRTu7k/edit?usp=drivesdk",
+                          "description": "",
+                          "path": "/Sandbox/Exports/Search Results/Number Search Results",
+                          "type": "file",
+                          "file_type": "Google Sheet"
+                        },
+                        {
+                          "name": "Sheet ID Check Search",
+                          "id": "1vZ7iFie3xCH4VQ8-nUJMxvgMt0ZEVfGHBI4ATCiRsrE",
+                          "modified": "2025-07-22T15:09:38.904Z",
+                          "size": "1024",
+                          "webViewLink": "https://docs.google.com/spreadsheets/d/1vZ7iFie3xCH4VQ8-nUJMxvgMt0ZEVfGHBI4ATCiRsrE/edit?usp=drivesdk",
+                          "description": "",
+                          "path": "/Sandbox/Exports/Search Results/Sheet ID Check Search",
+                          "type": "file",
+                          "file_type": "Google Sheet"
+                        },
+                        {
+                          "name": "Search Results - With Exclusions",
+                          "id": "1C0ymtiFzuTYasZiPiVWL7e-AUSEiBUfUnsxs6-yKYlE",
+                          "modified": "2025-06-25T23:26:56.558Z",
+                          "size": "5267",
+                          "webViewLink": "https://docs.google.com/spreadsheets/d/1C0ymtiFzuTYasZiPiVWL7e-AUSEiBUfUnsxs6-yKYlE/edit?usp=drivesdk",
+                          "description": "",
+                          "path": "/Sandbox/Exports/Search Results/Search Results - With Exclusions",
+                          "type": "file",
+                          "file_type": "Google Sheet"
+                        },
+                        {
+                          "name": "Number Sub Folder Search Results_Test_1",
+                          "id": "1TgkEPE7stqQ8Kzs8l4mqgTd3s3pzisNCUeo4OaFsi6I",
+                          "modified": "2025-06-25T22:42:05.203Z",
+                          "size": "1024",
+                          "webViewLink": "https://docs.google.com/spreadsheets/d/1TgkEPE7stqQ8Kzs8l4mqgTd3s3pzisNCUeo4OaFsi6I/edit?usp=drivesdk",
+                          "description": "",
+                          "path": "/Sandbox/Exports/Search Results/Number Sub Folder Search Results_Test_1",
+                          "type": "file",
+                          "file_type": "Google Sheet"
+                        },
+                        {
+                          "name": "Number Sub Folder Search Results_Test_1",
+                          "id": "16EX6AqZPw8kxXz7lqqZFTuPRqTxXxSGR_CSVPR8Fd5w",
+                          "modified": "2025-06-25T22:33:17.044Z",
+                          "size": "1024",
+                          "webViewLink": "https://docs.google.com/spreadsheets/d/16EX6AqZPw8kxXz7lqqZFTuPRqTxXxSGR_CSVPR8Fd5w/edit?usp=drivesdk",
+                          "description": "",
+                          "path": "/Sandbox/Exports/Search Results/Number Sub Folder Search Results_Test_1",
+                          "type": "file",
+                          "file_type": "Google Sheet"
+                        },
+                        {
+                          "name": "Number Sub Folder Search Results",
+                          "id": "1v_bFylK0o-j98cNYnxqaLGXavS8TBaaFvSkkQD27MEI",
+                          "modified": "2025-06-25T21:09:53.770Z",
+                          "size": "5980",
+                          "webViewLink": "https://docs.google.com/spreadsheets/d/1v_bFylK0o-j98cNYnxqaLGXavS8TBaaFvSkkQD27MEI/edit?usp=drivesdk",
+                          "description": "",
+                          "path": "/Sandbox/Exports/Search Results/Number Sub Folder Search Results",
+                          "type": "file",
+                          "file_type": "Google Sheet"
+                        }
+                      ],
+                      "total_items": 6
+                    }
+                  }
+                ],
+                "files": [
+                  {
+                    "name": "tadpole_coords_for_python_Sheet1.csv",
+                    "id": "1cD31BfeoanBn7rpx2E1NXtVcQoTmh9cW",
+                    "modified": "2025-07-14T19:59:54.000Z",
+                    "size": "59170",
+                    "webViewLink": "https://drive.google.com/file/d/1cD31BfeoanBn7rpx2E1NXtVcQoTmh9cW/view?usp=drivesdk",
+                    "description": "",
+                    "path": "/Sandbox/Exports/tadpole_coords_for_python_Sheet1.csv",
+                    "type": "file",
+                    "file_type": "CSV"
+                  },
+                  {
+                    "name": "611_ID_Extractor_Stats_July_10_2025",
+                    "id": "16Dl5MmrseqCHh8rUpkevVwBJlC_IlwxAWYHhVtyDCo0",
+                    "modified": "2025-07-10T18:36:37.855Z",
+                    "size": "806679",
+                    "webViewLink": "https://docs.google.com/spreadsheets/d/16Dl5MmrseqCHh8rUpkevVwBJlC_IlwxAWYHhVtyDCo0/edit?usp=drivesdk",
+                    "description": "",
+                    "path": "/Sandbox/Exports/611_ID_Extractor_Stats_July_10_2025",
+                    "type": "file",
+                    "file_type": "Google Sheet"
+                  },
+                  {
+                    "name": "ex_folder_id_search_1",
+                    "id": "1QrAgaos18KGVwjN-hE3wLeig-gqxuStWkfwHK8idBaqH0j5FWZRd4Ha3",
+                    "modified": "2025-06-25T23:08:34.091Z",
+                    "size": "N/A",
+                    "webViewLink": "https://script.google.com/d/1QrAgaos18KGVwjN-hE3wLeig-gqxuStWkfwHK8idBaqH0j5FWZRd4Ha3/edit?usp=drivesdk",
+                    "description": "",
+                    "path": "/Sandbox/Exports/ex_folder_id_search_1",
+                    "type": "file",
+                    "file_type": "VND.GOOGLE-APPS.SCRIPT"
+                  },
+                  {
+                    "name": "Folder & Subfolder Spreadsheet IDs Finder",
+                    "id": "12aYM6NEkpRSbcObJmuI0UF5Zg-NoDrsOIV90yL0l9_gopLthabOG6-Kp",
+                    "modified": "2025-06-25T22:30:12.400Z",
+                    "size": "N/A",
+                    "webViewLink": "https://script.google.com/d/12aYM6NEkpRSbcObJmuI0UF5Zg-NoDrsOIV90yL0l9_gopLthabOG6-Kp/edit?usp=drivesdk",
+                    "description": "",
+                    "path": "/Sandbox/Exports/Folder & Subfolder Spreadsheet IDs Finder",
+                    "type": "file",
+                    "file_type": "VND.GOOGLE-APPS.SCRIPT"
+                  },
+                  {
+                    "name": "exclude_folder_ID_Search",
+                    "id": "1HIePNZXOiBbXRohcQw6ewljNBRsg21N5ftA3UZfeM574w8XgEU_t_3II",
+                    "modified": "2025-06-25T20:40:49.962Z",
+                    "size": "N/A",
+                    "webViewLink": "https://script.google.com/d/1HIePNZXOiBbXRohcQw6ewljNBRsg21N5ftA3UZfeM574w8XgEU_t_3II/edit?usp=drivesdk",
+                    "description": "",
+                    "path": "/Sandbox/Exports/exclude_folder_ID_Search",
+                    "type": "file",
+                    "file_type": "VND.GOOGLE-APPS.SCRIPT"
+                  },
+                  {
+                    "name": "Single Folder Spreadsheet IDs Search",
+                    "id": "1JYwBa0bBs2mN6xXHwWdRBx5NJRg0sRmuaNDJGmzxXuA10ff0zNZyBpnX",
+                    "modified": "2025-06-25T17:02:12.636Z",
+                    "size": "N/A",
+                    "webViewLink": "https://script.google.com/d/1JYwBa0bBs2mN6xXHwWdRBx5NJRg0sRmuaNDJGmzxXuA10ff0zNZyBpnX/edit?usp=drivesdk",
+                    "description": "",
+                    "path": "/Sandbox/Exports/Single Folder Spreadsheet IDs Search",
+                    "type": "file",
+                    "file_type": "VND.GOOGLE-APPS.SCRIPT"
+                  },
+                  {
+                    "name": "BANCv457_unproofread_somas_sorted_by_size.csv",
+                    "id": "13KldMXB2tWVGa_zbiwfc8oKHY73T4tZ2",
+                    "modified": "2025-04-29T16:38:32.000Z",
+                    "size": "383722",
+                    "webViewLink": "https://drive.google.com/file/d/13KldMXB2tWVGa_zbiwfc8oKHY73T4tZ2/view?usp=drivesdk",
+                    "description": "",
+                    "path": "/Sandbox/Exports/BANCv457_unproofread_somas_sorted_by_size.csv",
+                    "type": "file",
+                    "file_type": "CSV"
+                  },
+                  {
+                    "name": "BANCv457_unproofread_somas_sorted_by_size.csv",
+                    "id": "1509g-OODojWpFooIX3Vv_fK6zmtBnHRD",
+                    "modified": "2025-04-29T16:38:32.000Z",
+                    "size": "383722",
+                    "webViewLink": "https://drive.google.com/file/d/1509g-OODojWpFooIX3Vv_fK6zmtBnHRD/view?usp=drivesdk",
+                    "description": "",
+                    "path": "/Sandbox/Exports/BANCv457_unproofread_somas_sorted_by_size.csv",
+                    "type": "file",
+                    "file_type": "CSV"
+                  },
+                  {
+                    "name": "BANCv457_unproofread_somas_sorted_by_size.csv",
+                    "id": "1Y_hkmxJh8GBoy1I0RSxLPLwNWoVckkfV",
+                    "modified": "2025-04-29T16:38:32.000Z",
+                    "size": "383722",
+                    "webViewLink": "https://drive.google.com/file/d/1Y_hkmxJh8GBoy1I0RSxLPLwNWoVckkfV/view?usp=drivesdk",
+                    "description": "",
+                    "path": "/Sandbox/Exports/BANCv457_unproofread_somas_sorted_by_size.csv",
+                    "type": "file",
+                    "file_type": "CSV"
+                  },
+                  {
+                    "name": "BANCv484_unproofread_pre_root_ids_with_100-200_PREsynapses_VNC_raw",
+                    "id": "1TK0ffiGP1VKuURGeaYe1TtEKejJNIR_8-IsLqcx_zjs",
+                    "modified": "2025-02-27T13:51:55.468Z",
+                    "size": "159680",
+                    "webViewLink": "https://docs.google.com/spreadsheets/d/1TK0ffiGP1VKuURGeaYe1TtEKejJNIR_8-IsLqcx_zjs/edit?usp=drivesdk",
+                    "description": "",
+                    "path": "/Sandbox/Exports/BANCv484_unproofread_pre_root_ids_with_100-200_PREsynapses_VNC_raw",
+                    "type": "file",
+                    "file_type": "Google Sheet"
+                  },
+                  {
+                    "name": "BANCv484_unproofread_pre_root_ids_with_100-200_PREsynapses_VNC.csv",
+                    "id": "1b15Ja0-oZUpuk-fVWjNV9WN92NgYUCNx",
+                    "modified": "2025-02-27T13:28:19.000Z",
+                    "size": "366424",
+                    "webViewLink": "https://drive.google.com/file/d/1b15Ja0-oZUpuk-fVWjNV9WN92NgYUCNx/view?usp=drivesdk",
+                    "description": "",
+                    "path": "/Sandbox/Exports/BANCv484_unproofread_pre_root_ids_with_100-200_PREsynapses_VNC.csv",
+                    "type": "file",
+                    "file_type": "CSV"
+                  },
+                  {
+                    "name": "BANCv470_unproofread_post_root_ids_with_100-200_synapses_CB-VNC_updated-backbone_again_Real_Mega_List",
+                    "id": "1_wj5UmGNQ86Do5ZFrFG-6s2unNqS7Hs8kDLghzXh1OU",
+                    "modified": "2025-02-19T23:52:14.181Z",
+                    "size": "79702",
+                    "webViewLink": "https://docs.google.com/spreadsheets/d/1_wj5UmGNQ86Do5ZFrFG-6s2unNqS7Hs8kDLghzXh1OU/edit?usp=drivesdk",
+                    "description": "",
+                    "path": "/Sandbox/Exports/BANCv470_unproofread_post_root_ids_with_100-200_synapses_CB-VNC_updated-backbone_again_Real_Mega_List",
+                    "type": "file",
+                    "file_type": "Google Sheet"
+                  },
+                  {
+                    "name": "BANCv470_unproofread_post_root_ids_with_100+_synapses_CB-VNC_updated-backbone_again.csv",
+                    "id": "1WA9UmbL9gOJl9J0ZazpZ4y6gSuHsvB2J",
+                    "modified": "2025-02-19T23:44:51.000Z",
+                    "size": "179129",
+                    "webViewLink": "https://drive.google.com/file/d/1WA9UmbL9gOJl9J0ZazpZ4y6gSuHsvB2J/view?usp=drivesdk",
+                    "description": "",
+                    "path": "/Sandbox/Exports/BANCv470_unproofread_post_root_ids_with_100+_synapses_CB-VNC_updated-backbone_again.csv",
+                    "type": "file",
+                    "file_type": "CSV"
+                  },
+                  {
+                    "name": "BANCv470_unproofread_pre_root_ids_with_100+_synapses_CB-VNC_updated-backbone.csv",
+                    "id": "15mYXD4ASItWiQsJ3OSbzxokQ-FxN-aZS",
+                    "modified": "2025-02-19T22:24:22.000Z",
+                    "size": "2266434",
+                    "webViewLink": "https://drive.google.com/file/d/15mYXD4ASItWiQsJ3OSbzxokQ-FxN-aZS/view?usp=drivesdk",
+                    "description": "",
+                    "path": "/Sandbox/Exports/BANCv470_unproofread_pre_root_ids_with_100+_synapses_CB-VNC_updated-backbone.csv",
+                    "type": "file",
+                    "file_type": "CSV"
+                  },
+                  {
+                    "name": "BANCv470_unproofread_pre_root_ids_with_100+_synapses_CB-VNC.csv",
+                    "id": "1AvItpdNmEvUTMX8OmSSyKBeCJUBHqs7S",
+                    "modified": "2025-02-19T21:55:34.000Z",
+                    "size": "2266140",
+                    "webViewLink": "https://drive.google.com/file/d/1AvItpdNmEvUTMX8OmSSyKBeCJUBHqs7S/view?usp=drivesdk",
+                    "description": "",
+                    "path": "/Sandbox/Exports/BANCv470_unproofread_pre_root_ids_with_100+_synapses_CB-VNC.csv",
+                    "type": "file",
+                    "file_type": "CSV"
+                  },
+                  {
+                    "name": "bancv470_unproofread_post_root_ids_with_100__synapses_cb-vnc",
+                    "id": "1RER_wAVeC8a4JcBkXOfvu2lBx4JqqPRMu9A2wOLE-9Q",
+                    "modified": "2025-02-19T20:13:44.591Z",
+                    "size": "129764",
+                    "webViewLink": "https://docs.google.com/spreadsheets/d/1RER_wAVeC8a4JcBkXOfvu2lBx4JqqPRMu9A2wOLE-9Q/edit?usp=drivesdk",
+                    "description": "",
+                    "path": "/Sandbox/Exports/bancv470_unproofread_post_root_ids_with_100__synapses_cb-vnc",
+                    "type": "file",
+                    "file_type": "Google Sheet"
+                  },
+                  {
+                    "name": "bancv470_unproofread_post_root_ids_with_100__synapses_cb-vnc",
+                    "id": "13cj1ZUFQsCVPhJBDdE0Yy4-fe72U0-hlwnz1v6Izt_k",
+                    "modified": "2025-02-19T20:13:33.588Z",
+                    "size": "129767",
+                    "webViewLink": "https://docs.google.com/spreadsheets/d/13cj1ZUFQsCVPhJBDdE0Yy4-fe72U0-hlwnz1v6Izt_k/edit?usp=drivesdk",
+                    "description": "",
+                    "path": "/Sandbox/Exports/bancv470_unproofread_post_root_ids_with_100__synapses_cb-vnc",
+                    "type": "file",
+                    "file_type": "Google Sheet"
+                  },
+                  {
+                    "name": "bancv470_unproofread_post_root_ids_with_100__synapses_cb-vnc.csv",
+                    "id": "1PsD5POsHWyL4KM1vspGHyfT5If285y8y",
+                    "modified": "2025-02-19T20:04:00.000Z",
+                    "size": "277056",
+                    "webViewLink": "https://drive.google.com/file/d/1PsD5POsHWyL4KM1vspGHyfT5If285y8y/view?usp=drivesdk",
+                    "description": "",
+                    "path": "/Sandbox/Exports/bancv470_unproofread_post_root_ids_with_100__synapses_cb-vnc.csv",
+                    "type": "file",
+                    "file_type": "CSV"
+                  },
+                  {
+                    "name": "bancv470_unproofread_post_root_ids_with_100__synapses_cb-vnc.csv",
+                    "id": "18cTIHeZJ9dlMpxUYThmGbi47F8WXFQG-",
+                    "modified": "2025-02-19T20:04:00.000Z",
+                    "size": "277056",
+                    "webViewLink": "https://drive.google.com/file/d/18cTIHeZJ9dlMpxUYThmGbi47F8WXFQG-/view?usp=drivesdk",
+                    "description": "",
+                    "path": "/Sandbox/Exports/bancv470_unproofread_post_root_ids_with_100__synapses_cb-vnc.csv",
+                    "type": "file",
+                    "file_type": "CSV"
+                  },
+                  {
+                    "name": "BANCv457_unproofread_segments_with_200+_synapses_materialization_noglia.csv",
+                    "id": "1HsmRQDg3GuTd88g0u08iCbvlyAOKVdRy",
+                    "modified": "2025-01-29T21:57:11.000Z",
+                    "size": "2210803",
+                    "webViewLink": "https://drive.google.com/file/d/1HsmRQDg3GuTd88g0u08iCbvlyAOKVdRy/view?usp=drivesdk",
+                    "description": "",
+                    "path": "/Sandbox/Exports/BANCv457_unproofread_segments_with_200+_synapses_materialization_noglia.csv",
+                    "type": "file",
+                    "file_type": "CSV"
+                  },
+                  {
+                    "name": "unproofread_200+_central_raw_data",
+                    "id": "1jKL129HQUTVe-mcDiNTjBUrlrCoNR0KjTfpZ9D2HiMs",
+                    "modified": "2025-01-22T15:23:35.791Z",
+                    "size": "369827",
+                    "webViewLink": "https://docs.google.com/spreadsheets/d/1jKL129HQUTVe-mcDiNTjBUrlrCoNR0KjTfpZ9D2HiMs/edit?usp=drivesdk",
+                    "description": "",
+                    "path": "/Sandbox/Exports/unproofread_200+_central_raw_data",
+                    "type": "file",
+                    "file_type": "Google Sheet"
+                  },
+                  {
+                    "name": "unproofread_segments_with_200__synapses_in_central_brain_materialization_v365.csv",
+                    "id": "1cK44ha6nUumViwE0ZcSRIx3cuJJF1tCh",
+                    "modified": "2025-01-22T15:12:21.000Z",
+                    "size": "807822",
+                    "webViewLink": "https://drive.google.com/file/d/1cK44ha6nUumViwE0ZcSRIx3cuJJF1tCh/view?usp=drivesdk",
+                    "description": "",
+                    "path": "/Sandbox/Exports/unproofread_segments_with_200__synapses_in_central_brain_materialization_v365.csv",
+                    "type": "file",
+                    "file_type": "CSV"
+                  },
+                  {
+                    "name": "unproofread_somas_sorted_by_size_ts1736376673",
+                    "id": "11ZIrJItZgJo5y4k4oSFSBIXsPIYnSwxyo6tJJDAzAUQ",
+                    "modified": "2025-01-10T15:57:54.998Z",
+                    "size": "195630",
+                    "webViewLink": "https://docs.google.com/spreadsheets/d/11ZIrJItZgJo5y4k4oSFSBIXsPIYnSwxyo6tJJDAzAUQ/edit?usp=drivesdk",
+                    "description": "",
+                    "path": "/Sandbox/Exports/unproofread_somas_sorted_by_size_ts1736376673",
+                    "type": "file",
+                    "file_type": "Google Sheet"
+                  },
+                  {
+                    "name": "unproofread_somas_sorted_by_size_ts1736376673",
+                    "id": "1SRHIjdLk6mx1_gRVkN5Y-eE56HbI-BXRAQYk0Ght_dw",
+                    "modified": "2025-01-10T15:19:54.929Z",
+                    "size": "194541",
+                    "webViewLink": "https://docs.google.com/spreadsheets/d/1SRHIjdLk6mx1_gRVkN5Y-eE56HbI-BXRAQYk0Ght_dw/edit?usp=drivesdk",
+                    "description": "",
+                    "path": "/Sandbox/Exports/unproofread_somas_sorted_by_size_ts1736376673",
+                    "type": "file",
+                    "file_type": "Google Sheet"
+                  },
+                  {
+                    "name": "unproofread_somas_sorted_by_size_ts1736376673",
+                    "id": "1BLlqjUexhahm3MF_pTXVNLwVGUxBs4fjA7ZTyPhho2A",
+                    "modified": "2025-01-10T15:19:33.691Z",
+                    "size": "194541",
+                    "webViewLink": "https://docs.google.com/spreadsheets/d/1BLlqjUexhahm3MF_pTXVNLwVGUxBs4fjA7ZTyPhho2A/edit?usp=drivesdk",
+                    "description": "",
+                    "path": "/Sandbox/Exports/unproofread_somas_sorted_by_size_ts1736376673",
+                    "type": "file",
+                    "file_type": "Google Sheet"
+                  },
+                  {
+                    "name": "unproofread_somas_sorted_by_size_ts1736376673",
+                    "id": "1Kuq18hl3iePkmnofeRbXppv2V-NNkb9wHgDqb6aCc8g",
+                    "modified": "2025-01-10T15:17:17.283Z",
+                    "size": "194547",
+                    "webViewLink": "https://docs.google.com/spreadsheets/d/1Kuq18hl3iePkmnofeRbXppv2V-NNkb9wHgDqb6aCc8g/edit?usp=drivesdk",
+                    "description": "",
+                    "path": "/Sandbox/Exports/unproofread_somas_sorted_by_size_ts1736376673",
+                    "type": "file",
+                    "file_type": "Google Sheet"
+                  },
+                  {
+                    "name": "unproofread_somas_sorted_by_size_ts1736376673",
+                    "id": "1TgdSaYAYNv-mfVsFpcDnHWqZwciLG1UdRqkbQ17deEk",
+                    "modified": "2025-01-10T15:16:58.714Z",
+                    "size": "194545",
+                    "webViewLink": "https://docs.google.com/spreadsheets/d/1TgdSaYAYNv-mfVsFpcDnHWqZwciLG1UdRqkbQ17deEk/edit?usp=drivesdk",
+                    "description": "",
+                    "path": "/Sandbox/Exports/unproofread_somas_sorted_by_size_ts1736376673",
+                    "type": "file",
+                    "file_type": "Google Sheet"
+                  },
+                  {
+                    "name": "unproofread_somas_sorted_by_size_ts1736376673.csv",
+                    "id": "1vobKHflpJRm4SIDnHHcobHNWrPufj5DF",
+                    "modified": "2025-01-10T15:15:35.000Z",
+                    "size": "537679",
+                    "webViewLink": "https://drive.google.com/file/d/1vobKHflpJRm4SIDnHHcobHNWrPufj5DF/view?usp=drivesdk",
+                    "description": "",
+                    "path": "/Sandbox/Exports/unproofread_somas_sorted_by_size_ts1736376673.csv",
+                    "type": "file",
+                    "file_type": "CSV"
+                  },
+                  {
+                    "name": "unproofread_somas_sorted_by_size_ts1736376673.csv",
+                    "id": "1lsPHmHkye-rbxtwob82ZV38ivd55lCiC",
+                    "modified": "2025-01-10T15:15:35.000Z",
+                    "size": "537679",
+                    "webViewLink": "https://drive.google.com/file/d/1lsPHmHkye-rbxtwob82ZV38ivd55lCiC/view?usp=drivesdk",
+                    "description": "",
+                    "path": "/Sandbox/Exports/unproofread_somas_sorted_by_size_ts1736376673.csv",
+                    "type": "file",
+                    "file_type": "CSV"
+                  }
+                ],
+                "total_items": 36
+              }
+            },
+            {
+              "name": "Helper Sheets",
+              "id": "1Zsg6GkuZnYAOmNCpI3Qq6T_Bq0eVCYMK",
+              "modified": "2025-08-23T16:54:09.546Z",
+              "size": "N/A",
+              "webViewLink": "https://drive.google.com/drive/folders/1Zsg6GkuZnYAOmNCpI3Qq6T_Bq0eVCYMK",
+              "description": "",
+              "path": "/Sandbox/Helper Sheets",
+              "type": "folder",
+              "contents": {
+                "folders": [],
+                "files": [
+                  {
+                    "name": "tadpole_coords_for_python",
+                    "id": "1QKZ32DGM1UvzLdjiKHQKhiKA3hH7VD8CC8jrD4tIQjY",
+                    "modified": "2025-07-16T18:06:20.216Z",
+                    "size": "14077",
+                    "webViewLink": "https://docs.google.com/spreadsheets/d/1QKZ32DGM1UvzLdjiKHQKhiKA3hH7VD8CC8jrD4tIQjY/edit?usp=drivesdk",
+                    "description": "",
+                    "path": "/Sandbox/Helper Sheets/tadpole_coords_for_python",
+                    "type": "file",
+                    "file_type": "Google Sheet"
+                  },
+                  {
+                    "name": "611_Extracted Root IDs_July_9th_2025",
+                    "id": "1y-6LVHNPWt1ye5-U1vHeVCFXBhpgFL93uTd4wy4LclA",
+                    "modified": "2025-07-10T21:33:42.805Z",
+                    "size": "4030931",
+                    "webViewLink": "https://docs.google.com/spreadsheets/d/1y-6LVHNPWt1ye5-U1vHeVCFXBhpgFL93uTd4wy4LclA/edit?usp=drivesdk",
+                    "description": "",
+                    "path": "/Sandbox/Helper Sheets/611_Extracted Root IDs_July_9th_2025",
+                    "type": "file",
+                    "file_type": "Google Sheet"
+                  }
+                ],
+                "total_items": 2
+              }
+            },
+            {
+              "name": "Ben's Copied list of Sheets",
+              "id": "1tVaiGZMdZsRTtAI6lItHGpzdqacA6h26",
+              "modified": "2024-10-07T13:59:46.452Z",
+              "size": "N/A",
+              "webViewLink": "https://drive.google.com/drive/folders/1tVaiGZMdZsRTtAI6lItHGpzdqacA6h26",
+              "description": "",
+              "path": "/Sandbox/Ben's Copied list of Sheets",
+              "type": "folder",
+              "contents": {
+                "folders": [],
+                "files": [
+                  {
+                    "name": "Copy of New_UPDATED_Can't_Fix_Mega_Sheet_For_Cave_Aug_27",
+                    "id": "1KKFKX95ACg2BfYdANW3QBKWIrFMO1t7L6Hmasq-Nw0Q",
+                    "modified": "2025-08-27T16:03:52.300Z",
+                    "size": "1853032",
+                    "webViewLink": "https://docs.google.com/spreadsheets/d/1KKFKX95ACg2BfYdANW3QBKWIrFMO1t7L6Hmasq-Nw0Q/edit?usp=drivesdk",
+                    "description": "",
+                    "path": "/Sandbox/Ben's Copied list of Sheets/Copy of New_UPDATED_Can't_Fix_Mega_Sheet_For_Cave_Aug_27",
+                    "type": "file",
+                    "file_type": "Google Sheet"
+                  },
+                  {
+                    "name": "Testing count if using AN/DN Sheet",
+                    "id": "1dSduXrQuurWTRKuR7d0-dcpue-pr362EC5HTL8mvgTQ",
+                    "modified": "2024-10-07T14:43:05.106Z",
+                    "size": "173555",
+                    "webViewLink": "https://docs.google.com/spreadsheets/d/1dSduXrQuurWTRKuR7d0-dcpue-pr362EC5HTL8mvgTQ/edit?usp=drivesdk",
+                    "description": "",
+                    "path": "/Sandbox/Ben's Copied list of Sheets/Testing count if using AN/DN Sheet",
+                    "type": "file",
+                    "file_type": "Google Sheet"
+                  },
+                  {
+                    "name": "test sheet import range",
+                    "id": "164PjwiF9XYGbQpUgo_OLHyb8v2Wa0_Rr0DXjqLrNTwo",
+                    "modified": "2024-10-03T20:47:12.082Z",
+                    "size": "1024",
+                    "webViewLink": "https://docs.google.com/spreadsheets/d/164PjwiF9XYGbQpUgo_OLHyb8v2Wa0_Rr0DXjqLrNTwo/edit?usp=drivesdk",
+                    "description": "",
+                    "path": "/Sandbox/Ben's Copied list of Sheets/test sheet import range",
+                    "type": "file",
+                    "file_type": "Google Sheet"
+                  },
+                  {
+                    "name": "Testing count if",
+                    "id": "1R5JwEoB9TsxH3WrkvpvX-b-2QIYaJZdAvJeOUjGupzI",
+                    "modified": "2024-10-03T20:18:05.439Z",
+                    "size": "1024",
+                    "webViewLink": "https://docs.google.com/spreadsheets/d/1R5JwEoB9TsxH3WrkvpvX-b-2QIYaJZdAvJeOUjGupzI/edit?usp=drivesdk",
+                    "description": "",
+                    "path": "/Sandbox/Ben's Copied list of Sheets/Testing count if",
+                    "type": "file",
+                    "file_type": "Google Sheet"
+                  },
+                  {
+                    "name": "Template for Nerve Task",
+                    "id": "185z9DAb4WWDzyeGmvv91TbSM6qNFln36Vi3NWHYlgMM",
+                    "modified": "2024-10-03T20:17:05.106Z",
+                    "size": "19294",
+                    "webViewLink": "https://docs.google.com/spreadsheets/d/185z9DAb4WWDzyeGmvv91TbSM6qNFln36Vi3NWHYlgMM/edit?usp=drivesdk",
+                    "description": "",
+                    "path": "/Sandbox/Ben's Copied list of Sheets/Template for Nerve Task",
+                    "type": "file",
+                    "file_type": "Google Sheet"
+                  },
+                  {
+                    "name": "ben's test",
+                    "id": "1m1EHzeBIKcRSWLKeUiS9xbLph1JL9VNzj6LQwY_vBO8",
+                    "modified": "2024-08-12T20:15:43.713Z",
+                    "size": "66186",
+                    "webViewLink": "https://docs.google.com/spreadsheets/d/1m1EHzeBIKcRSWLKeUiS9xbLph1JL9VNzj6LQwY_vBO8/edit?usp=drivesdk",
+                    "description": "",
+                    "path": "/Sandbox/Ben's Copied list of Sheets/ben's test",
+                    "type": "file",
+                    "file_type": "Google Sheet"
+                  }
+                ],
+                "total_items": 6
+              }
+            }
+          ],
+          "files": [
+            {
+              "name": "sheet adder master sheet",
+              "id": "1GS50WewjyMkcQ0W4-AI4HxhQgHgdekEHOI8ciSvQpxU",
+              "modified": "2025-12-04T00:37:14.934Z",
+              "size": "1024",
+              "webViewLink": "https://docs.google.com/spreadsheets/d/1GS50WewjyMkcQ0W4-AI4HxhQgHgdekEHOI8ciSvQpxU/edit?usp=drivesdk",
+              "description": "",
+              "path": "/Sandbox/sheet adder master sheet",
+              "type": "file",
+              "file_type": "Google Sheet"
+            },
+            {
+              "name": "Template Of Advanced Work Sheet - Extra Columns & Filters",
+              "id": "1tWMjNnmHTt-PqykqGs6EsY5MM-qr4XQYU_mp-WhMLe8",
+              "modified": "2025-08-23T16:56:41.215Z",
+              "size": "528544",
+              "webViewLink": "https://docs.google.com/spreadsheets/d/1tWMjNnmHTt-PqykqGs6EsY5MM-qr4XQYU_mp-WhMLe8/edit?usp=drivesdk",
+              "description": "",
+              "path": "/Sandbox/Template Of Advanced Work Sheet - Extra Columns & Filters",
+              "type": "file",
+              "file_type": "Google Sheet"
+            },
+            {
+              "name": "coord_test",
+              "id": "19LjtPe4hE36J7aIwKkJl89CA-ZkKV-JEo2FxG8pt6NU",
+              "modified": "2025-07-15T17:31:25.245Z",
+              "size": "1024",
+              "webViewLink": "https://docs.google.com/spreadsheets/d/19LjtPe4hE36J7aIwKkJl89CA-ZkKV-JEo2FxG8pt6NU/edit?usp=drivesdk",
+              "description": "",
+              "path": "/Sandbox/coord_test",
+              "type": "file",
+              "file_type": "Google Sheet"
+            },
+            {
+              "name": "proofread_Princeton_250527_STD_Template_1",
+              "id": "1mn2PzElJTHI2LK9NMZQ70AJrUxIDhaMQJMl9FnyI0DY",
+              "modified": "2025-07-08T21:01:31.494Z",
+              "size": "890894",
+              "webViewLink": "https://docs.google.com/spreadsheets/d/1mn2PzElJTHI2LK9NMZQ70AJrUxIDhaMQJMl9FnyI0DY/edit?usp=drivesdk",
+              "description": "",
+              "path": "/Sandbox/proofread_Princeton_250527_STD_Template_1",
+              "type": "file",
+              "file_type": "Google Sheet"
+            },
+            {
+              "name": "proofread_Princeton_250527_STD_Template",
+              "id": "1QtXusCtY_3F_jMo-zBzjsSf6grH0gAczbpNLN2MhtxU",
+              "modified": "2025-06-26T20:38:21.281Z",
+              "size": "527774",
+              "webViewLink": "https://docs.google.com/spreadsheets/d/1QtXusCtY_3F_jMo-zBzjsSf6grH0gAczbpNLN2MhtxU/edit?usp=drivesdk",
+              "description": "",
+              "path": "/Sandbox/proofread_Princeton_250527_STD_Template",
+              "type": "file",
+              "file_type": "Google Sheet"
+            },
+            {
+              "name": "Filter_Template_Testing_2_Sexually_Dimorfic_Example",
+              "id": "1rf9CrtZ11HrDGdYfuvY4jYnSM5iISpKVSAL_EXVe1f8",
+              "modified": "2025-06-25T23:21:27.368Z",
+              "size": "113993",
+              "webViewLink": "https://docs.google.com/spreadsheets/d/1rf9CrtZ11HrDGdYfuvY4jYnSM5iISpKVSAL_EXVe1f8/edit?usp=drivesdk",
+              "description": "",
+              "path": "/Sandbox/Filter_Template_Testing_2_Sexually_Dimorfic_Example",
+              "type": "file",
+              "file_type": "Google Sheet"
+            },
+            {
+              "name": "Example of_Automatic_Error_Tracking_sexually dimorphic_defunct_but_might_have_useful_formulas ",
+              "id": "1X3fdpaiTqLqGQHIg2mIUhf30bXcTXj58oIr_dKOKJQA",
+              "modified": "2025-05-05T15:35:57.799Z",
+              "size": "41880",
+              "webViewLink": "https://docs.google.com/spreadsheets/d/1X3fdpaiTqLqGQHIg2mIUhf30bXcTXj58oIr_dKOKJQA/edit?usp=drivesdk",
+              "description": "",
+              "path": "/Sandbox/Example of_Automatic_Error_Tracking_sexually dimorphic_defunct_but_might_have_useful_formulas ",
+              "type": "file",
+              "file_type": "Google Sheet"
+            },
+            {
+              "name": "BANCv457_unproofread_somas_sorted_by_size",
+              "id": "1J0APt4v9GSisi7vNB6CqGakEGujihNXEFFhl1lCf2qQ",
+              "modified": "2025-04-29T17:29:52.075Z",
+              "size": "141350",
+              "webViewLink": "https://docs.google.com/spreadsheets/d/1J0APt4v9GSisi7vNB6CqGakEGujihNXEFFhl1lCf2qQ/edit?usp=drivesdk",
+              "description": "",
+              "path": "/Sandbox/BANCv457_unproofread_somas_sorted_by_size",
+              "type": "file",
+              "file_type": "Google Sheet"
+            },
+            {
+              "name": "BANCv457_unproofread_somas_sorted_by_size",
+              "id": "1Cj1CEl7i8CWolZVmNaBohNHjk0AM8FuuYLkwKHrA5lk",
+              "modified": "2025-04-29T17:26:56.840Z",
+              "size": "140757",
+              "webViewLink": "https://docs.google.com/spreadsheets/d/1Cj1CEl7i8CWolZVmNaBohNHjk0AM8FuuYLkwKHrA5lk/edit?usp=drivesdk",
+              "description": "",
+              "path": "/Sandbox/BANCv457_unproofread_somas_sorted_by_size",
+              "type": "file",
+              "file_type": "Google Sheet"
+            },
+            {
+              "name": "BANCv484_unproofread_pre_root_ids_with_100-200_PREsynapses_VNC",
+              "id": "1TNAzC1iSz3XlCe4hkWP_OZUMyZHPHhFEkQabyClG2ok",
+              "modified": "2025-02-27T13:29:05.666Z",
+              "size": "159474",
+              "webViewLink": "https://docs.google.com/spreadsheets/d/1TNAzC1iSz3XlCe4hkWP_OZUMyZHPHhFEkQabyClG2ok/edit?usp=drivesdk",
+              "description": "",
+              "path": "/Sandbox/BANCv484_unproofread_pre_root_ids_with_100-200_PREsynapses_VNC",
+              "type": "file",
+              "file_type": "Google Sheet"
+            },
+            {
+              "name": "BANCv470_unproofread_pre_root_ids_with_100+_synapses_CB-VNC_updated-backbone_Mega_sheet_defunct",
+              "id": "1W0IywhCqMZhmMddGShxMCYwIx3a80MslYqALqxZgeE0",
+              "modified": "2025-02-19T23:52:28.992Z",
+              "size": "816598",
+              "webViewLink": "https://docs.google.com/spreadsheets/d/1W0IywhCqMZhmMddGShxMCYwIx3a80MslYqALqxZgeE0/edit?usp=drivesdk",
+              "description": "",
+              "path": "/Sandbox/BANCv470_unproofread_pre_root_ids_with_100+_synapses_CB-VNC_updated-backbone_Mega_sheet_defunct",
+              "type": "file",
+              "file_type": "Google Sheet"
+            }
+          ],
+          "total_items": 70
+        }
+      },
+      {
+        "name": "Assigned",
+        "id": "1pVxrBbgPbYPw6yuG4vZ1Om8IthwARO4-",
+        "modified": "2025-12-04T00:33:06.826Z",
+        "size": "N/A",
+        "webViewLink": "https://drive.google.com/drive/folders/1pVxrBbgPbYPw6yuG4vZ1Om8IthwARO4-",
+        "description": "",
+        "path": "/Assigned",
+        "type": "folder",
+        "contents": {
+          "folders": [
+            {
+              "name": "Marissia",
+              "id": "1UUG46uZaxI1ICjOTgfpcVd85U_8oWhF2",
+              "modified": "2025-12-04T00:58:39.014Z",
+              "size": "N/A",
+              "webViewLink": "https://drive.google.com/drive/folders/1UUG46uZaxI1ICjOTgfpcVd85U_8oWhF2",
+              "description": "",
+              "path": "/Assigned/Marissia",
+              "type": "folder",
+              "contents": {
+                "folders": [],
+                "files": [
+                  {
+                    "name": "Merge_Monsters",
+                    "id": "1x067ir32bwwSJOx4NfP2hiBWwSsS-O0EArYCTHTT3hY",
+                    "modified": "2025-05-27T18:54:07.885Z",
+                    "size": "3943",
+                    "webViewLink": "https://docs.google.com/spreadsheets/d/1x067ir32bwwSJOx4NfP2hiBWwSsS-O0EArYCTHTT3hY/edit?usp=drivesdk",
+                    "description": "",
+                    "path": "/Assigned/Marissia/Merge_Monsters",
+                    "type": "file",
+                    "file_type": "Google Sheet"
+                  }
+                ],
+                "total_items": 1
+              }
+            },
+            {
+              "name": "Arie",
+              "id": "15UCKgd0OjZiLTQEwjschCmSc7XvjdA-s",
+              "modified": "2025-12-04T00:54:38.522Z",
+              "size": "N/A",
+              "webViewLink": "https://drive.google.com/drive/folders/15UCKgd0OjZiLTQEwjschCmSc7XvjdA-s",
+              "description": "",
+              "path": "/Assigned/Arie",
+              "type": "folder",
+              "contents": {
+                "folders": [],
+                "files": [
+                  {
+                    "name": "New_UPDATED_Can't_Fix_Mega_Sheet_For_Cave_Aug_27",
+                    "id": "1vexclH3_G1sx5y__XXMAW8XtVlLNE_PB_qkG0GIhpjA",
+                    "modified": "2025-08-27T19:03:34.528Z",
+                    "size": "1730607",
+                    "webViewLink": "https://docs.google.com/spreadsheets/d/1vexclH3_G1sx5y__XXMAW8XtVlLNE_PB_qkG0GIhpjA/edit?usp=drivesdk",
+                    "description": "",
+                    "path": "/Assigned/Arie/New_UPDATED_Can't_Fix_Mega_Sheet_For_Cave_Aug_27",
+                    "type": "file",
+                    "file_type": "Google Sheet"
+                  },
+                  {
+                    "name": "UPDATED_Can't_Fix_Mega_Sheet_May_2025",
+                    "id": "1kkl8Vr-_CZw-rwQDJESNuesN5TlSk7MUcnq3rXE9k2s",
+                    "modified": "2025-07-02T21:01:58.558Z",
+                    "size": "1568785",
+                    "webViewLink": "https://docs.google.com/spreadsheets/d/1kkl8Vr-_CZw-rwQDJESNuesN5TlSk7MUcnq3rXE9k2s/edit?usp=drivesdk",
+                    "description": "",
+                    "path": "/Assigned/Arie/UPDATED_Can't_Fix_Mega_Sheet_May_2025",
+                    "type": "file",
+                    "file_type": "Google Sheet"
+                  },
+                  {
+                    "name": "54k Cells Mega List",
+                    "id": "1Yk2AJL8cI3eUBkxNUNi5eZVARl1Iyz3MDQAWE81ypSo",
+                    "modified": "2025-06-25T15:08:51.239Z",
+                    "size": "1001011",
+                    "webViewLink": "https://docs.google.com/spreadsheets/d/1Yk2AJL8cI3eUBkxNUNi5eZVARl1Iyz3MDQAWE81ypSo/edit?usp=drivesdk",
+                    "description": "",
+                    "path": "/Assigned/Arie/54k Cells Mega List",
+                    "type": "file",
+                    "file_type": "Google Sheet"
+                  },
+                  {
+                    "name": "Can't_Fix_Mega_Sheet",
+                    "id": "1jL00W4mCPR9XDx1feoPfzjB2IBPP_Y3SoFwU8lIPfLE",
+                    "modified": "2025-05-07T14:50:30.760Z",
+                    "size": "516139",
+                    "webViewLink": "https://docs.google.com/spreadsheets/d/1jL00W4mCPR9XDx1feoPfzjB2IBPP_Y3SoFwU8lIPfLE/edit?usp=drivesdk",
+                    "description": "",
+                    "path": "/Assigned/Arie/Can't_Fix_Mega_Sheet",
+                    "type": "file",
+                    "file_type": "Google Sheet"
+                  }
+                ],
+                "total_items": 4
+              }
+            },
+            {
+              "name": "Jasper",
+              "id": "1e8Ctmg0rVEgCdLxnbo1Slrd32RfapsBG",
+              "modified": "2025-12-04T00:52:46.315Z",
+              "size": "N/A",
+              "webViewLink": "https://drive.google.com/drive/folders/1e8Ctmg0rVEgCdLxnbo1Slrd32RfapsBG",
+              "description": "",
+              "path": "/Assigned/Jasper",
+              "type": "folder",
+              "contents": {
+                "folders": [
+                  {
+                    "name": "Sent to Jasper For Batch Unsubmit",
+                    "id": "1hXKdNUXWrXA_9BbdRScNeQAH2n2tUCVI",
+                    "modified": "2025-01-14T18:33:57.165Z",
+                    "size": "N/A",
+                    "webViewLink": "https://drive.google.com/drive/folders/1hXKdNUXWrXA_9BbdRScNeQAH2n2tUCVI",
+                    "description": "",
+                    "path": "/Assigned/Jasper/Sent to Jasper For Batch Unsubmit",
+                    "type": "folder",
+                    "contents": {
+                      "folders": [],
+                      "files": [
+                        {
+                          "name": "central_brain_nblast_scores_sorted_Review_SORTED",
+                          "id": "1_r7FcgLpere9jeaHgsZfOKRRuYWxh63DrdnXj8tzrig",
+                          "modified": "2025-01-29T21:46:08.760Z",
+                          "size": "2049",
+                          "webViewLink": "https://docs.google.com/spreadsheets/d/1_r7FcgLpere9jeaHgsZfOKRRuYWxh63DrdnXj8tzrig/edit?usp=drivesdk",
+                          "description": "",
+                          "path": "/Assigned/Jasper/Sent to Jasper For Batch Unsubmit/central_brain_nblast_scores_sorted_Review_SORTED",
+                          "type": "file",
+                          "file_type": "Google Sheet"
+                        }
+                      ],
+                      "total_items": 1
+                    }
+                  }
+                ],
+                "files": [],
+                "total_items": 2
+              }
+            },
+            {
+              "name": "Tommy",
+              "id": "1uTIIsDUW7MAiPRagXZmcsb2R52BJ0390",
+              "modified": "2025-12-04T00:34:18.913Z",
+              "size": "N/A",
+              "webViewLink": "https://drive.google.com/drive/folders/1uTIIsDUW7MAiPRagXZmcsb2R52BJ0390",
+              "description": "",
+              "path": "/Assigned/Tommy",
+              "type": "folder",
+              "contents": {
+                "folders": [],
+                "files": [
+                  {
+                    "name": "tommy_611_outline.txt",
+                    "id": "19_rp7zLNmWnaMoeCJQGtVtJ9xqUZ4Drm",
+                    "modified": "2025-12-04T01:21:33.000Z",
+                    "size": "4089",
+                    "webViewLink": "https://drive.google.com/file/d/19_rp7zLNmWnaMoeCJQGtVtJ9xqUZ4Drm/view?usp=drivesdk",
+                    "description": "",
+                    "path": "/Assigned/Tommy/tommy_611_outline.txt",
+                    "type": "file",
+                    "file_type": "PLAIN"
+                  },
+                  {
+                    "name": "tommy_611_clarifications.html",
+                    "id": "1fu56mQrAElGYazp60cr4-R8RoBHIQU5j",
+                    "modified": "2025-12-04T01:14:54.000Z",
+                    "size": "27785",
+                    "webViewLink": "https://drive.google.com/file/d/1fu56mQrAElGYazp60cr4-R8RoBHIQU5j/view?usp=drivesdk",
+                    "description": "",
+                    "path": "/Assigned/Tommy/tommy_611_clarifications.html",
+                    "type": "file",
+                    "file_type": "HTML"
+                  },
+                  {
+                    "name": "tommy_macrina_611_clarifications.md",
+                    "id": "1HiZxjCgR53g9JyciJuIMCX1Wejsog9IF",
+                    "modified": "2025-12-04T01:08:04.000Z",
+                    "size": "301",
+                    "webViewLink": "https://drive.google.com/file/d/1HiZxjCgR53g9JyciJuIMCX1Wejsog9IF/view?usp=drivesdk",
+                    "description": "",
+                    "path": "/Assigned/Tommy/tommy_macrina_611_clarifications.md",
+                    "type": "file",
+                    "file_type": "MARKDOWN"
+                  }
+                ],
+                "total_items": 3
+              }
+            },
+            {
+              "name": "Szi-chieh",
+              "id": "14naDXUEDmZafoHh6owQyVCeJmNVH05pJ",
+              "modified": "2025-12-04T00:34:05.049Z",
+              "size": "N/A",
+              "webViewLink": "https://drive.google.com/drive/folders/14naDXUEDmZafoHh6owQyVCeJmNVH05pJ",
+              "description": "",
+              "path": "/Assigned/Szi-chieh",
+              "type": "folder",
+              "contents": {
+                "folders": [
+                  {
+                    "name": "Before_Ben_Sheets",
+                    "id": "1nypre2N0YIsg444avaEgqKbS104juTvZ",
+                    "modified": "2025-05-12T18:23:58.462Z",
+                    "size": "N/A",
+                    "webViewLink": "https://drive.google.com/drive/folders/1nypre2N0YIsg444avaEgqKbS104juTvZ",
+                    "description": "",
+                    "path": "/Assigned/Szi-chieh/Before_Ben_Sheets",
+                    "type": "folder",
+                    "contents": {
+                      "folders": [
+                        {
+                          "name": "Stats_Added",
+                          "id": "1nyR20cDC11JpPIgLcdBnROpBeP6DZ_gI",
+                          "modified": "2025-05-12T20:53:26.846Z",
+                          "size": "N/A",
+                          "webViewLink": "https://drive.google.com/drive/folders/1nyR20cDC11JpPIgLcdBnROpBeP6DZ_gI",
+                          "description": "",
+                          "path": "/Assigned/Szi-chieh/Before_Ben_Sheets/Stats_Added",
+                          "type": "folder",
+                          "contents": {
+                            "folders": [],
+                            "files": [
+                              {
+                                "name": "v254_unproofread_OL-Right_group1",
+                                "id": "1wLqaTkRz0puEWeOm1fbgqC9MaFDzE4ZEBWtJX9mkTMw",
+                                "modified": "2025-09-09T19:20:46.534Z",
+                                "size": "690702",
+                                "webViewLink": "https://docs.google.com/spreadsheets/d/1wLqaTkRz0puEWeOm1fbgqC9MaFDzE4ZEBWtJX9mkTMw/edit?usp=drivesdk",
+                                "description": "",
+                                "path": "/Assigned/Szi-chieh/Before_Ben_Sheets/Stats_Added/v254_unproofread_OL-Right_group1",
+                                "type": "file",
+                                "file_type": "Google Sheet"
+                              },
+                              {
+                                "name": "3b.Nerve Ending",
+                                "id": "1Hhv49tprffrmNFHeKdkP1-0RCGD0kqgsAxN6zJuubPE",
+                                "modified": "2025-08-27T14:38:27.304Z",
+                                "size": "595316",
+                                "webViewLink": "https://docs.google.com/spreadsheets/d/1Hhv49tprffrmNFHeKdkP1-0RCGD0kqgsAxN6zJuubPE/edit?usp=drivesdk",
+                                "description": "",
+                                "path": "/Assigned/Szi-chieh/Before_Ben_Sheets/Stats_Added/3b.Nerve Ending",
+                                "type": "file",
+                                "file_type": "Google Sheet"
+                              },
+                              {
+                                "name": "13.v305_OrphanBB_CB500+syn",
+                                "id": "128cPsW9yrYEs27ypTu8NJGJZC2bCNIuXtCy_fZ1kVes",
+                                "modified": "2025-07-08T20:10:37.752Z",
+                                "size": "437942",
+                                "webViewLink": "https://docs.google.com/spreadsheets/d/128cPsW9yrYEs27ypTu8NJGJZC2bCNIuXtCy_fZ1kVes/edit?usp=drivesdk",
+                                "description": "",
+                                "path": "/Assigned/Szi-chieh/Before_Ben_Sheets/Stats_Added/13.v305_OrphanBB_CB500+syn",
+                                "type": "file",
+                                "file_type": "Google Sheet"
+                              },
+                              {
+                                "name": "v254_unproofread_OL-Right_group2",
+                                "id": "1Ewuih3-5JspIR1AsxApzXmPi4ClC02H16-2zJrq841U",
+                                "modified": "2025-07-07T21:08:16.863Z",
+                                "size": "697981",
+                                "webViewLink": "https://docs.google.com/spreadsheets/d/1Ewuih3-5JspIR1AsxApzXmPi4ClC02H16-2zJrq841U/edit?usp=drivesdk",
+                                "description": "",
+                                "path": "/Assigned/Szi-chieh/Before_Ben_Sheets/Stats_Added/v254_unproofread_OL-Right_group2",
+                                "type": "file",
+                                "file_type": "Google Sheet"
+                              },
+                              {
+                                "name": "10. v282_OrphanBB_conn15",
+                                "id": "1v6s55q62XvLY78izJXOaxUDf233FUeBmjrVFvbuaj98",
+                                "modified": "2025-07-07T21:02:03.625Z",
+                                "size": "172777",
+                                "webViewLink": "https://docs.google.com/spreadsheets/d/1v6s55q62XvLY78izJXOaxUDf233FUeBmjrVFvbuaj98/edit?usp=drivesdk",
+                                "description": "",
+                                "path": "/Assigned/Szi-chieh/Before_Ben_Sheets/Stats_Added/10. v282_OrphanBB_conn15",
+                                "type": "file",
+                                "file_type": "Google Sheet"
+                              },
+                              {
+                                "name": "4. remained unproofread_NC_v229",
+                                "id": "1ep99M2UTgFxxtrwZomIkNtat2WMBKY0UJhWw111pY7M",
+                                "modified": "2025-07-07T21:01:34.901Z",
+                                "size": "364149",
+                                "webViewLink": "https://docs.google.com/spreadsheets/d/1ep99M2UTgFxxtrwZomIkNtat2WMBKY0UJhWw111pY7M/edit?usp=drivesdk",
+                                "description": "",
+                                "path": "/Assigned/Szi-chieh/Before_Ben_Sheets/Stats_Added/4. remained unproofread_NC_v229",
+                                "type": "file",
+                                "file_type": "Google Sheet"
+                              },
+                              {
+                                "name": "2. unproofread_NC_v151, v157, v159",
+                                "id": "1y5maZN4C4TYybe9kSdVSv2mpj3Tf764p4bRRKnrcf1k",
+                                "modified": "2025-07-02T21:36:37.918Z",
+                                "size": "748781",
+                                "webViewLink": "https://docs.google.com/spreadsheets/d/1y5maZN4C4TYybe9kSdVSv2mpj3Tf764p4bRRKnrcf1k/edit?usp=drivesdk",
+                                "description": "",
+                                "path": "/Assigned/Szi-chieh/Before_Ben_Sheets/Stats_Added/2. unproofread_NC_v151, v157, v159",
+                                "type": "file",
+                                "file_type": "Google Sheet"
+                              },
+                              {
+                                "name": "3a. neck connective unmarked complete",
+                                "id": "1DUceYWoABJuLt-AgszHm2L9ppRtYS3v5Rzzpv54jakw",
+                                "modified": "2025-07-02T21:28:30.576Z",
+                                "size": "46564",
+                                "webViewLink": "https://docs.google.com/spreadsheets/d/1DUceYWoABJuLt-AgszHm2L9ppRtYS3v5Rzzpv54jakw/edit?usp=drivesdk",
+                                "description": "",
+                                "path": "/Assigned/Szi-chieh/Before_Ben_Sheets/Stats_Added/3a. neck connective unmarked complete",
+                                "type": "file",
+                                "file_type": "Google Sheet"
+                              },
+                              {
+                                "name": "7. v258_remained_unproofread_CB+VNC",
+                                "id": "1C_09jvYUj5wnTr4u7zQ0r1vEF6XBO8U5mg8Ed4UG028",
+                                "modified": "2025-06-25T20:52:04.411Z",
+                                "size": "484164",
+                                "webViewLink": "https://docs.google.com/spreadsheets/d/1C_09jvYUj5wnTr4u7zQ0r1vEF6XBO8U5mg8Ed4UG028/edit?usp=drivesdk",
+                                "description": "",
+                                "path": "/Assigned/Szi-chieh/Before_Ben_Sheets/Stats_Added/7. v258_remained_unproofread_CB+VNC",
+                                "type": "file",
+                                "file_type": "Google Sheet"
+                              },
+                              {
+                                "name": "12.v305_OrphanBB_VNC500+syn",
+                                "id": "1hRp7sG2IPvYhnB9Fj1GQU5tkiWo_EDdqo9XxoGCMSRw",
+                                "modified": "2025-05-27T19:05:22.329Z",
+                                "size": "205925",
+                                "webViewLink": "https://docs.google.com/spreadsheets/d/1hRp7sG2IPvYhnB9Fj1GQU5tkiWo_EDdqo9XxoGCMSRw/edit?usp=drivesdk",
+                                "description": "",
+                                "path": "/Assigned/Szi-chieh/Before_Ben_Sheets/Stats_Added/12.v305_OrphanBB_VNC500+syn",
+                                "type": "file",
+                                "file_type": "Google Sheet"
+                              },
+                              {
+                                "name": "1. AN/DN and random cell in NC",
+                                "id": "1w4osz8N6h6nFBcTMZxro5HZpo8GfcvuR4dGZBC4TpyI",
+                                "modified": "2025-05-27T19:02:35.135Z",
+                                "size": "1575685",
+                                "webViewLink": "https://docs.google.com/spreadsheets/d/1w4osz8N6h6nFBcTMZxro5HZpo8GfcvuR4dGZBC4TpyI/edit?usp=drivesdk",
+                                "description": "",
+                                "path": "/Assigned/Szi-chieh/Before_Ben_Sheets/Stats_Added/1. AN/DN and random cell in NC",
+                                "type": "file",
+                                "file_type": "Google Sheet"
+                              },
+                              {
+                                "name": "v236_remained unproofread_CB_group1",
+                                "id": "11H3MTClzr_2eZlTDaqArjohluRa-Exr_IZJABvJjuCM",
+                                "modified": "2025-05-27T19:02:14.296Z",
+                                "size": "293828",
+                                "webViewLink": "https://docs.google.com/spreadsheets/d/11H3MTClzr_2eZlTDaqArjohluRa-Exr_IZJABvJjuCM/edit?usp=drivesdk",
+                                "description": "",
+                                "path": "/Assigned/Szi-chieh/Before_Ben_Sheets/Stats_Added/v236_remained unproofread_CB_group1",
+                                "type": "file",
+                                "file_type": "Google Sheet"
+                              },
+                              {
+                                "name": "v274_unproofread_OL-RightBox10_group1",
+                                "id": "1S6pZJbZ3Qn68Z4oL0BHJ2_k8Wh5B8hdF249tUbhGNXQ",
+                                "modified": "2025-05-27T19:01:41.628Z",
+                                "size": "648947",
+                                "webViewLink": "https://docs.google.com/spreadsheets/d/1S6pZJbZ3Qn68Z4oL0BHJ2_k8Wh5B8hdF249tUbhGNXQ/edit?usp=drivesdk",
+                                "description": "",
+                                "path": "/Assigned/Szi-chieh/Before_Ben_Sheets/Stats_Added/v274_unproofread_OL-RightBox10_group1",
+                                "type": "file",
+                                "file_type": "Google Sheet"
+                              },
+                              {
+                                "name": "v236_remained unproofread_CB_group2",
+                                "id": "1_8mZj58uyerj4RnDkrf95F6C45V6okWpn26R509D9oE",
+                                "modified": "2025-05-27T19:00:34.094Z",
+                                "size": "307190",
+                                "webViewLink": "https://docs.google.com/spreadsheets/d/1_8mZj58uyerj4RnDkrf95F6C45V6okWpn26R509D9oE/edit?usp=drivesdk",
+                                "description": "",
+                                "path": "/Assigned/Szi-chieh/Before_Ben_Sheets/Stats_Added/v236_remained unproofread_CB_group2",
+                                "type": "file",
+                                "file_type": "Google Sheet"
+                              },
+                              {
+                                "name": "v274_unproofread_OL-RightBox10_group2",
+                                "id": "1jrnGcMOM6g8AkKCDm-wGKt05eJftUyIDSv7G-W5lQ_E",
+                                "modified": "2025-05-27T18:58:45.447Z",
+                                "size": "652131",
+                                "webViewLink": "https://docs.google.com/spreadsheets/d/1jrnGcMOM6g8AkKCDm-wGKt05eJftUyIDSv7G-W5lQ_E/edit?usp=drivesdk",
+                                "description": "",
+                                "path": "/Assigned/Szi-chieh/Before_Ben_Sheets/Stats_Added/v274_unproofread_OL-RightBox10_group2",
+                                "type": "file",
+                                "file_type": "Google Sheet"
+                              },
+                              {
+                                "name": "9. v282_OrphanBB100",
+                                "id": "1enSlAVAe9FoVAlTZ_LNp08qGC0s4pC5bNyk0wlaRoPM",
+                                "modified": "2025-05-27T18:43:15.694Z",
+                                "size": "142865",
+                                "webViewLink": "https://docs.google.com/spreadsheets/d/1enSlAVAe9FoVAlTZ_LNp08qGC0s4pC5bNyk0wlaRoPM/edit?usp=drivesdk",
+                                "description": "",
+                                "path": "/Assigned/Szi-chieh/Before_Ben_Sheets/Stats_Added/9. v282_OrphanBB100",
+                                "type": "file",
+                                "file_type": "Google Sheet"
+                              },
+                              {
+                                "name": "3. unproofread_CB",
+                                "id": "1wTzT9Oj6A3FNgSsa_rlXF1wGbAoCYTSsn4iBYj08sYw",
+                                "modified": "2025-05-19T20:36:57.031Z",
+                                "size": "1722478",
+                                "webViewLink": "https://docs.google.com/spreadsheets/d/1wTzT9Oj6A3FNgSsa_rlXF1wGbAoCYTSsn4iBYj08sYw/edit?usp=drivesdk",
+                                "description": "",
+                                "path": "/Assigned/Szi-chieh/Before_Ben_Sheets/Stats_Added/3. unproofread_CB",
+                                "type": "file",
+                                "file_type": "Google Sheet"
+                              }
+                            ],
+                            "total_items": 17
+                          }
+                        },
+                        {
+                          "name": "Combined_Versions",
+                          "id": "1VKduJT1Os8FAFnQ4wjSkVPHTpJwAKqjk",
+                          "modified": "2025-05-12T20:11:37.298Z",
+                          "size": "N/A",
+                          "webViewLink": "https://drive.google.com/drive/folders/1VKduJT1Os8FAFnQ4wjSkVPHTpJwAKqjk",
+                          "description": "",
+                          "path": "/Assigned/Szi-chieh/Before_Ben_Sheets/Combined_Versions",
+                          "type": "folder",
+                          "contents": {
+                            "folders": [],
+                            "files": [
+                              {
+                                "name": "BENS_Copy_of_BANC_proofreading_group1_FOR_STATS_CONTAINS_COMBINED_WOORKSHEETS",
+                                "id": "1pVVDbEuDCXPvJUOaA99TiyxzRXrRn89OiKhA9H2EfaY",
+                                "modified": "2025-05-13T14:45:37.841Z",
+                                "size": "1883675",
+                                "webViewLink": "https://docs.google.com/spreadsheets/d/1pVVDbEuDCXPvJUOaA99TiyxzRXrRn89OiKhA9H2EfaY/edit?usp=drivesdk",
+                                "description": "",
+                                "path": "/Assigned/Szi-chieh/Before_Ben_Sheets/Combined_Versions/BENS_Copy_of_BANC_proofreading_group1_FOR_STATS_CONTAINS_COMBINED_WOORKSHEETS",
+                                "type": "file",
+                                "file_type": "Google Sheet"
+                              },
+                              {
+                                "name": "5. v236_remained unproofread_CB_combined",
+                                "id": "16WUPDyZK7k2qb32_eILHti5WWt1qv9C-cemr3aXPckA",
+                                "modified": "2025-05-13T14:24:09.255Z",
+                                "size": "583140",
+                                "webViewLink": "https://docs.google.com/spreadsheets/d/16WUPDyZK7k2qb32_eILHti5WWt1qv9C-cemr3aXPckA/edit?usp=drivesdk",
+                                "description": "",
+                                "path": "/Assigned/Szi-chieh/Before_Ben_Sheets/Combined_Versions/5. v236_remained unproofread_CB_combined",
+                                "type": "file",
+                                "file_type": "Google Sheet"
+                              },
+                              {
+                                "name": "BENS_Copy_OF_BANC_proofreading_group2_FOR_STATS_CONTAINS_COMBINED_WOORKSHEETS",
+                                "id": "1nqo8HwnmSdMC0pY-FSIOOeT8mJwheVSxHYgfmN3zFn8",
+                                "modified": "2025-05-12T20:22:19.411Z",
+                                "size": "1656759",
+                                "webViewLink": "https://docs.google.com/spreadsheets/d/1nqo8HwnmSdMC0pY-FSIOOeT8mJwheVSxHYgfmN3zFn8/edit?usp=drivesdk",
+                                "description": "",
+                                "path": "/Assigned/Szi-chieh/Before_Ben_Sheets/Combined_Versions/BENS_Copy_OF_BANC_proofreading_group2_FOR_STATS_CONTAINS_COMBINED_WOORKSHEETS",
+                                "type": "file",
+                                "file_type": "Google Sheet"
+                              },
+                              {
+                                "name": "8. v274_unproofread_OL-RightBox10_combined",
+                                "id": "1wittYlFq7A5ADN_x1BANxboVap_t376-Q8SfE1i4-Mo",
+                                "modified": "2025-05-12T18:30:25.403Z",
+                                "size": "1215510",
+                                "webViewLink": "https://docs.google.com/spreadsheets/d/1wittYlFq7A5ADN_x1BANxboVap_t376-Q8SfE1i4-Mo/edit?usp=drivesdk",
+                                "description": "",
+                                "path": "/Assigned/Szi-chieh/Before_Ben_Sheets/Combined_Versions/8. v274_unproofread_OL-RightBox10_combined",
+                                "type": "file",
+                                "file_type": "Google Sheet"
+                              },
+                              {
+                                "name": "6. v254_unproofread_OL-Right_combined",
+                                "id": "1C48jO9vWGFwlp-JtCRG4ap04pjLTnN7wIbOvppPqAfU",
+                                "modified": "2025-05-12T18:28:45.469Z",
+                                "size": "1327415",
+                                "webViewLink": "https://docs.google.com/spreadsheets/d/1C48jO9vWGFwlp-JtCRG4ap04pjLTnN7wIbOvppPqAfU/edit?usp=drivesdk",
+                                "description": "",
+                                "path": "/Assigned/Szi-chieh/Before_Ben_Sheets/Combined_Versions/6. v254_unproofread_OL-Right_combined",
+                                "type": "file",
+                                "file_type": "Google Sheet"
+                              }
+                            ],
+                            "total_items": 5
+                          }
+                        }
+                      ],
+                      "files": [],
+                      "total_items": 24
+                    }
+                  }
+                ],
+                "files": [],
+                "total_items": 25
+              }
+            },
+            {
+              "name": "Chris",
+              "id": "1rgEszMLDakccy39ug0y6Gs7h6itbWSPj",
+              "modified": "2025-12-04T00:33:51.640Z",
+              "size": "N/A",
+              "webViewLink": "https://drive.google.com/drive/folders/1rgEszMLDakccy39ug0y6Gs7h6itbWSPj",
+              "description": "",
+              "path": "/Assigned/Chris",
+              "type": "folder",
+              "contents": {
+                "folders": [
+                  {
+                    "name": "Proofread_Princeton_Cit_Sci_250527",
+                    "id": "1HID8JomiJRzeYju-OFzB9Oqq9cIGF2td",
+                    "modified": "2025-06-30T19:05:46.990Z",
+                    "size": "N/A",
+                    "webViewLink": "https://drive.google.com/drive/folders/1HID8JomiJRzeYju-OFzB9Oqq9cIGF2td",
+                    "description": "",
+                    "path": "/Assigned/Chris/Proofread_Princeton_Cit_Sci_250527",
+                    "type": "folder",
+                    "contents": {
+                      "folders": [],
+                      "files": [
+                        {
+                          "name": "Manual_Missing_In-Out_1",
+                          "id": "1D_fyd1qKO5YCe7-LxLT_u0joaVlDk8fQh7qXoPmELcc",
+                          "modified": "2025-12-04T01:46:16.069Z",
+                          "size": "11067",
+                          "webViewLink": "https://docs.google.com/spreadsheets/d/1D_fyd1qKO5YCe7-LxLT_u0joaVlDk8fQh7qXoPmELcc/edit?usp=drivesdk",
+                          "description": "",
+                          "path": "/Assigned/Chris/Proofread_Princeton_Cit_Sci_250527/Manual_Missing_In-Out_1",
+                          "type": "file",
+                          "file_type": "Google Sheet"
+                        },
+                        {
+                          "name": "Manual_Tadpole_1",
+                          "id": "1dd6KYpdO2mNnjEFDo8EugLJBqXpIN6n2agozP0SzasY",
+                          "modified": "2025-12-04T01:42:37.946Z",
+                          "size": "10897",
+                          "webViewLink": "https://docs.google.com/spreadsheets/d/1dd6KYpdO2mNnjEFDo8EugLJBqXpIN6n2agozP0SzasY/edit?usp=drivesdk",
+                          "description": "",
+                          "path": "/Assigned/Chris/Proofread_Princeton_Cit_Sci_250527/Manual_Tadpole_1",
+                          "type": "file",
+                          "file_type": "Google Sheet"
+                        },
+                        {
+                          "name": "Manual_Tadpole_3",
+                          "id": "12srFm6-lKxG77w3GR1jQTO91l581sgzlgeDzB9uMEok",
+                          "modified": "2025-12-04T01:37:09.499Z",
+                          "size": "10256",
+                          "webViewLink": "https://docs.google.com/spreadsheets/d/12srFm6-lKxG77w3GR1jQTO91l581sgzlgeDzB9uMEok/edit?usp=drivesdk",
+                          "description": "",
+                          "path": "/Assigned/Chris/Proofread_Princeton_Cit_Sci_250527/Manual_Tadpole_3",
+                          "type": "file",
+                          "file_type": "Google Sheet"
+                        },
+                        {
+                          "name": "Manual_Tadpole_2",
+                          "id": "1bCnG7ELpQJ1334lA_LGrANjFser_XWQnl8kl77sFJdQ",
+                          "modified": "2025-12-04T01:01:40.267Z",
+                          "size": "11748",
+                          "webViewLink": "https://docs.google.com/spreadsheets/d/1bCnG7ELpQJ1334lA_LGrANjFser_XWQnl8kl77sFJdQ/edit?usp=drivesdk",
+                          "description": "",
+                          "path": "/Assigned/Chris/Proofread_Princeton_Cit_Sci_250527/Manual_Tadpole_2",
+                          "type": "file",
+                          "file_type": "Google Sheet"
+                        },
+                        {
+                          "name": "All_Optic_Putative_Tadpole_1",
+                          "id": "1dHYW_k93ZKlRYMZLzecuUwEhl3WWASBjjIcINVx8XiQ",
+                          "modified": "2025-12-03T06:34:39.111Z",
+                          "size": "14107",
+                          "webViewLink": "https://docs.google.com/spreadsheets/d/1dHYW_k93ZKlRYMZLzecuUwEhl3WWASBjjIcINVx8XiQ/edit?usp=drivesdk",
+                          "description": "",
+                          "path": "/Assigned/Chris/Proofread_Princeton_Cit_Sci_250527/All_Optic_Putative_Tadpole_1",
+                          "type": "file",
+                          "file_type": "Google Sheet"
+                        },
+                        {
+                          "name": "Asymmetric_Input-Output_1",
+                          "id": "1UuQTLyCidpnS7Hy4RXHdKcwBDGu7xYGuvA9hv_U7OZ4",
+                          "modified": "2025-11-28T01:24:56.201Z",
+                          "size": "11892",
+                          "webViewLink": "https://docs.google.com/spreadsheets/d/1UuQTLyCidpnS7Hy4RXHdKcwBDGu7xYGuvA9hv_U7OZ4/edit?usp=drivesdk",
+                          "description": "",
+                          "path": "/Assigned/Chris/Proofread_Princeton_Cit_Sci_250527/Asymmetric_Input-Output_1",
+                          "type": "file",
+                          "file_type": "Google Sheet"
+                        },
+                        {
+                          "name": "Other_Manual_1",
+                          "id": "1goJpViwyi62keC9eq-5rKxqL5F3BpPnpCP8mYzMmS-w",
+                          "modified": "2025-10-03T00:12:21.056Z",
+                          "size": "75552",
+                          "webViewLink": "https://docs.google.com/spreadsheets/d/1goJpViwyi62keC9eq-5rKxqL5F3BpPnpCP8mYzMmS-w/edit?usp=drivesdk",
+                          "description": "",
+                          "path": "/Assigned/Chris/Proofread_Princeton_Cit_Sci_250527/Other_Manual_1",
+                          "type": "file",
+                          "file_type": "Google Sheet"
+                        },
+                        {
+                          "name": "With_Nucleus_notProofread_1",
+                          "id": "1RDfP0RHcyqwIlZL6caM2XouSyYx5UxrfqRtZpV_xF2s",
+                          "modified": "2025-10-01T05:56:55.676Z",
+                          "size": "343214",
+                          "webViewLink": "https://docs.google.com/spreadsheets/d/1RDfP0RHcyqwIlZL6caM2XouSyYx5UxrfqRtZpV_xF2s/edit?usp=drivesdk",
+                          "description": "",
+                          "path": "/Assigned/Chris/Proofread_Princeton_Cit_Sci_250527/With_Nucleus_notProofread_1",
+                          "type": "file",
+                          "file_type": "Google Sheet"
+                        },
+                        {
+                          "name": "Missing_Axon_1",
+                          "id": "1T1MHSorbNEaRTBHBVH0S7BP5s-t0Ve3ItjK7SEow0I8",
+                          "modified": "2025-09-30T08:28:42.027Z",
+                          "size": "41034",
+                          "webViewLink": "https://docs.google.com/spreadsheets/d/1T1MHSorbNEaRTBHBVH0S7BP5s-t0Ve3ItjK7SEow0I8/edit?usp=drivesdk",
+                          "description": "",
+                          "path": "/Assigned/Chris/Proofread_Princeton_Cit_Sci_250527/Missing_Axon_1",
+                          "type": "file",
+                          "file_type": "Google Sheet"
+                        },
+                        {
+                          "name": "Manual_Tadpole_4",
+                          "id": "1tMM_1lD6HDaDGbvOFmn37XW2H8BvCHrq9CGQVyihdi8",
+                          "modified": "2025-09-24T15:23:54.316Z",
+                          "size": "7120",
+                          "webViewLink": "https://docs.google.com/spreadsheets/d/1tMM_1lD6HDaDGbvOFmn37XW2H8BvCHrq9CGQVyihdi8/edit?usp=drivesdk",
+                          "description": "",
+                          "path": "/Assigned/Chris/Proofread_Princeton_Cit_Sci_250527/Manual_Tadpole_4",
+                          "type": "file",
+                          "file_type": "Google Sheet"
+                        },
+                        {
+                          "name": "Probably_Incomplete_Kenyon_Cell_1",
+                          "id": "1XxBcSM_CYKPx2_sPnBtLZHb9uz1hNVf5-ZRIrmUdd5A",
+                          "modified": "2025-09-23T15:22:20.391Z",
+                          "size": "44448",
+                          "webViewLink": "https://docs.google.com/spreadsheets/d/1XxBcSM_CYKPx2_sPnBtLZHb9uz1hNVf5-ZRIrmUdd5A/edit?usp=drivesdk",
+                          "description": "",
+                          "path": "/Assigned/Chris/Proofread_Princeton_Cit_Sci_250527/Probably_Incomplete_Kenyon_Cell_1",
+                          "type": "file",
+                          "file_type": "Google Sheet"
+                        },
+                        {
+                          "name": "Putative_Tadpole_1",
+                          "id": "1bEh-t-c711PeJpHxJd5ZJo6It5p24EAtEzrGAINtpwc",
+                          "modified": "2025-07-22T15:30:46.381Z",
+                          "size": "6093",
+                          "webViewLink": "https://docs.google.com/spreadsheets/d/1bEh-t-c711PeJpHxJd5ZJo6It5p24EAtEzrGAINtpwc/edit?usp=drivesdk",
+                          "description": "",
+                          "path": "/Assigned/Chris/Proofread_Princeton_Cit_Sci_250527/Putative_Tadpole_1",
+                          "type": "file",
+                          "file_type": "Google Sheet"
+                        },
+                        {
+                          "name": "Copy of Manual_Tadpole_1",
+                          "id": "1uy7IhYE0megP8p5Uk3dpdYY28paxfiTLUmy0i66viyA",
+                          "modified": "2025-07-22T14:31:02.081Z",
+                          "size": "8588",
+                          "webViewLink": "https://docs.google.com/spreadsheets/d/1uy7IhYE0megP8p5Uk3dpdYY28paxfiTLUmy0i66viyA/edit?usp=drivesdk",
+                          "description": "",
+                          "path": "/Assigned/Chris/Proofread_Princeton_Cit_Sci_250527/Copy of Manual_Tadpole_1",
+                          "type": "file",
+                          "file_type": "Google Sheet"
+                        }
+                      ],
+                      "total_items": 13
+                    }
+                  }
+                ],
+                "files": [
+                  {
+                    "name": "Total Stats OL_Left_For_Chris_2:30_Meeting",
+                    "id": "1nMRq1w9JFJtLNdjRJG_OOxrpr8d6brRbVqtkIfnT7fo",
+                    "modified": "2025-09-10T13:42:42.344Z",
+                    "size": "2944",
+                    "webViewLink": "https://docs.google.com/spreadsheets/d/1nMRq1w9JFJtLNdjRJG_OOxrpr8d6brRbVqtkIfnT7fo/edit?usp=drivesdk",
+                    "description": "",
+                    "path": "/Assigned/Chris/Total Stats OL_Left_For_Chris_2:30_Meeting",
+                    "type": "file",
+                    "file_type": "Google Sheet"
+                  },
+                  {
+                    "name": "BANC_Ripped_Area_Mega_Sheet_For_Chris",
+                    "id": "1uVjnhqR6XmncE3SW9fMn3teiwVOFut7HoLsTQf70zzo",
+                    "modified": "2025-09-03T16:06:53.032Z",
+                    "size": "542267",
+                    "webViewLink": "https://docs.google.com/spreadsheets/d/1uVjnhqR6XmncE3SW9fMn3teiwVOFut7HoLsTQf70zzo/edit?usp=drivesdk",
+                    "description": "",
+                    "path": "/Assigned/Chris/BANC_Ripped_Area_Mega_Sheet_For_Chris",
+                    "type": "file",
+                    "file_type": "Google Sheet"
+                  },
+                  {
+                    "name": "Stats_Before_After_2.0.png",
+                    "id": "1BMnZcPtU7KgN5GT7uKM0umDEuCsqsCge",
+                    "modified": "2025-05-20T00:24:36.798Z",
+                    "size": "97664",
+                    "webViewLink": "https://drive.google.com/file/d/1BMnZcPtU7KgN5GT7uKM0umDEuCsqsCge/view?usp=drivesdk",
+                    "description": "",
+                    "path": "/Assigned/Chris/Stats_Before_After_2.0.png",
+                    "type": "file",
+                    "file_type": "PNG"
+                  }
+                ],
+                "total_items": 17
+              }
+            },
+            {
+              "name": "Ran",
+              "id": "1_h-JZu5eUfLvAEzWpbKwO9w6SyIXThOm",
+              "modified": "2025-12-04T00:33:46.699Z",
+              "size": "N/A",
+              "webViewLink": "https://drive.google.com/drive/folders/1_h-JZu5eUfLvAEzWpbKwO9w6SyIXThOm",
+              "description": "",
+              "path": "/Assigned/Ran",
+              "type": "folder",
+              "contents": {
+                "folders": [],
+                "files": [
+                  {
+                    "name": "Path-Swaps-For-Ran",
+                    "id": "10WC1o8_yhiNWFFnvsGBHt0VzXIT1uqGtJY-00vRXrYs",
+                    "modified": "2025-07-23T14:19:57.736Z",
+                    "size": "3821",
+                    "webViewLink": "https://docs.google.com/spreadsheets/d/10WC1o8_yhiNWFFnvsGBHt0VzXIT1uqGtJY-00vRXrYs/edit?usp=drivesdk",
+                    "description": "",
+                    "path": "/Assigned/Ran/Path-Swaps-For-Ran",
+                    "type": "file",
+                    "file_type": "Google Sheet"
+                  }
+                ],
+                "total_items": 1
+              }
+            }
+          ],
+          "files": [],
+          "total_items": 60
+        }
+      }
+    ],
+    "files": [
+      {
+        "name": "Read Me",
+        "id": "1W9kmRSwq_1ZGyS_vTt8R4PIsnDRVzmowDgZglbZ77Hk",
+        "modified": "2025-08-23T17:23:09.241Z",
+        "size": "1024",
+        "webViewLink": "https://docs.google.com/document/d/1W9kmRSwq_1ZGyS_vTt8R4PIsnDRVzmowDgZglbZ77Hk/edit?usp=drivesdk",
+        "description": "",
+        "path": "/Read Me",
+        "type": "file",
+        "file_type": "Google Doc"
+      }
+    ],
+    "total_items": 220
+  },
+  "analysis": {
+    "total_folders": 5,
+    "total_files": 1,
+    "total_items": 220,
+    "file_types": {
+      "Google Doc": 3,
+      "Google Sheet": 155,
+      "PDF": 2,
+      "Google Slides": 1,
+      "VND.GOOGLE-APPS.FORM": 1,
+      "CSV": 14,
+      "VND.GOOGLE-APPS.SCRIPT": 4,
+      "PLAIN": 1,
+      "HTML": 1,
+      "MARKDOWN": 1,
+      "PNG": 1
+    },
+    "patterns": {
+      "organizational_motifs": [],
+      "naming_conventions": [
+        "Hyphenated names"
+      ],
+      "file_types": {
+        "Google Doc": 3,
+        "Google Sheet": 155,
+        "PDF": 2,
+        "Google Slides": 1,
+        "VND.GOOGLE-APPS.FORM": 1,
+        "CSV": 14,
+        "VND.GOOGLE-APPS.SCRIPT": 4,
+        "PLAIN": 1,
+        "HTML": 1,
+        "MARKDOWN": 1,
+        "PNG": 1
+      },
+      "thematic_groupings": [],
+      "folder_organization": "Unknown"
+    }
+  },
+  "scan_timestamp": "2025-12-03T20:47:01.305154"
+}

@@ -1,0 +1,93 @@
+611 MANAGEMENT SHEETS - DETAILED STRUCTURE
+============================================================
+
+Total items: 220
+Top-level folders: 5
+Top-level files: 1
+
+
+Inbound-Tasks
+  Files: 0, Subfolders: 0
+
+Manager-Tools
+  Files: 1, Subfolders: 2
+  File types: Google Sheet(1)
+  Sample files: Ben's Master Status Sheet
+
+  - 611_Invoice_Billing
+    Files: 7, Subfolders: 1
+    File types: Google Sheet(5), PDF(2)
+    Sample files: BILLINGApril2025TeamCBanc[67].xlsx, Invoice_March_2025.pdf, Invoice_April_2025.pdf
+
+  - Templates
+    Files: 0, Subfolders: 3
+
+611-Fly-Team
+  Files: 0, Subfolders: 2
+
+  - Documentation
+    Files: 3, Subfolders: 0
+    File types: Google Doc(1), Google Sheet(1), Google Slides(1)
+    Sample files: 611 BANC Contributors, 611 Training Outline, Proofreading Tags and Their Meaning
+
+  - 611_Work_Sheets
+    Files: 0, Subfolders: 2
+
+Sandbox
+  Files: 11, Subfolders: 4
+  File types: Google Sheet(11)
+  Sample files: sheet adder master sheet, Template Of Advanced Work Sheet - Extra Columns & Filters, coord_test
+
+  - Duplicated-Files
+    Files: 11, Subfolders: 0
+    File types: Google Doc(1), Google Sheet(9), VND.GOOGLE-APPS.FORM(1)
+    Sample files: CKS_Copy of New_UPDATED_Can't_Fix_Mega_Sheet_For_Cave_Aug_27, Copy of New_UPDATED_Can't_Fix_Mega_Sheet_For_Cave_Aug_27_CKS-version, Copy of Tracer Project Request Form
+
+  - Exports
+    Files: 29, Subfolders: 1
+    File types: CSV(14), Google Sheet(11), VND.GOOGLE-APPS.SCRIPT(4)
+    Sample files: tadpole_coords_for_python_Sheet1.csv, 611_ID_Extractor_Stats_July_10_2025, ex_folder_id_search_1
+
+  - Helper Sheets
+    Files: 2, Subfolders: 0
+    File types: Google Sheet(2)
+    Sample files: tadpole_coords_for_python, 611_Extracted Root IDs_July_9th_2025
+
+  - Ben's Copied list of Sheets
+    Files: 6, Subfolders: 0
+    File types: Google Sheet(6)
+    Sample files: Copy of New_UPDATED_Can't_Fix_Mega_Sheet_For_Cave_Aug_27, Testing count if using AN/DN Sheet, test sheet import range
+
+Assigned
+  Files: 0, Subfolders: 7
+
+  - Marissia
+    Files: 1, Subfolders: 0
+    File types: Google Sheet(1)
+    Sample files: Merge_Monsters
+
+  - Arie
+    Files: 4, Subfolders: 0
+    File types: Google Sheet(4)
+    Sample files: New_UPDATED_Can't_Fix_Mega_Sheet_For_Cave_Aug_27, UPDATED_Can't_Fix_Mega_Sheet_May_2025, 54k Cells Mega List
+
+  - Jasper
+    Files: 0, Subfolders: 1
+
+  - Tommy
+    Files: 3, Subfolders: 0
+    File types: HTML(1), MARKDOWN(1), PLAIN(1)
+    Sample files: tommy_611_outline.txt, tommy_611_clarifications.html, tommy_macrina_611_clarifications.md
+
+  - Szi-chieh
+    Files: 0, Subfolders: 1
+
+  - Chris
+    Files: 3, Subfolders: 1
+    File types: Google Sheet(2), PNG(1)
+    Sample files: Total Stats OL_Left_For_Chris_2:30_Meeting, BANC_Ripped_Area_Mega_Sheet_For_Chris, Stats_Before_After_2.0.png
+
+  - Ran
+    Files: 1, Subfolders: 0
+    File types: Google Sheet(1)
+    Sample files: Path-Swaps-For-Ran
